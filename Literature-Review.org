@@ -14,20 +14,20 @@ News aggregation is a special type of document clustering This news article with
 Recent studies in text clustering, external knowledge bases such as WordNet, to understand concepts for documents and / or to identify named entities began to use as reference, [11], [12], [13]. In this approach, the documents are searched for and used in specific assets or sources of external information banks, documents are presented and then considered as documents documents, with regard to law same or similar personalities and relationships included, are measured to a number of metrics. "Linked Data" is therefore a first type of external reference source. Linked data was first defined by Tim Berners-Lee and introduced "structured data published on the Web and best practices for publication" [14], [15]. Linking Açık Veri (LOD) and spend 2 [16] such projects, collect data sources and documents linked. LOD lists the combined amount of data more than 1000 and dbpedia3 4.5 million more than anything else (or resources) and more than 3 million messages about it (RDF triple) and this collection is one of the largest and most centralized records. In this paper, a data-driven group of questions linked to the news article, a semantic clustering approach. We use the data or specially connected assets dbpedi to measure similarities between news articles.
 
 
-1) Semantic document classification (clustering) and definition of problems
+** 1. Semantic document classification (clustering) and definition of problems
 There are billions of text documents that can not be searched efficiently because the web is large and the classification, association, or text of texts is insufficient for automatic and better understanding. Semantic document clustering; Similarity-based classification, which is used to group documents into meaningful sets, is a technique used in intelligent document classification. In this approach, semantic relationships between words are considered. Documents that are semantically related are grouped in the same group, and documents that are not semantically related are grouped into another group. The semantic approach can also help to determine the connotation of a community. The semantic approach focuses on the meanings of words, and thus the semantic approach generally uses dictionaries to find relationships between terms to generate keywords [1]. classification; Better documentation, document scanning and text review are important. Traditionally, clustering techniques do not consider semantic relationships between words such as synonymy and extreme returns. Ontologies such as WordNet have been used to improve clustering and semantic relationships. WordNet-based clustering methods are often based on the analysis of single-word texts. they do not do sentence-based analysis [2]. Some methods rely on NER-based entity matching techniques for word relationships (such as WorNet associations) or semantic document classification. In previous methods, various methods of "embedding words" were used to classify text documents.
 
 
-1.1) Embedding of base document classification (clustering)
+** 1. 1. Embedding of base document classification (clustering)
 Word anchoring techniques are based on similarities in the syntax of the words in documents on classified documents. This does not work in most cases. For example, a document that talks about the "president" of a company and the "president" of a country can also be categorized incorrectly. For example, a document that talks about Trump and another document that talks about Putin should be similarly classified (talks on heads of state), but word declarations could not capture so-called similarities.
  
  
  
-1.2) Semantic document clustering:
+** 1. 2. Semantic document clustering
 Numerous sources, medical reports, economic analysis, scientific journals, news, blogs, etc. It generates valuable information in the text. It is very difficult to maintain and access these documents without proper classification. These problems can be overcome by appropriate document classification. Only a few documents have been classified. All of them have a needs classification and they are uncontrolled. In this context, clustering is the only solution. Traditional clustering techniques and text clustering have some differences. Relationships between words are very important for the formation of clusters. Semantic clustering has proven to be a more appropriate clustering technique for texts. [7]
 Document clustering and subject modeling are two interrelated tasks that can be mutually beneficial. Topic modeling can reflect documents into a subject area that facilitates effective document clustering. Cluster tags discovered with the document cluster can be included in topic models to extract local topics specific to each common and common topics shared by all clusters. we propose a multi-grain clustering topic model (MGCTM) that integrates document clustering and subject modeling into a unified framework and performs two tasks in common to achieve the best overall performance. Our model often combines two components: a mix component used to discover hidden groups in the document aggregate, and a topic model component used for mining multi-part topics, including common topics shared between each cluster-specific local topics and clusters. We use approximate variational inference and learn the posteriori and model parameters of hidden variables. The experiments in the two data sets show the effectiveness of our model.
  
-1.2.1) Linked Data
+** 1. 2. 1.  Linked Data
 The connected data correlates the data and removes the existing interference between the data. Semantic questions can be answered by giving meaning to data in Linked Data. With Linked Data, data is shared in a format that computers can automatically understand from texts that people can understand [8].
  
 The data community, based on semantic web standards, has established a set of principles for data that are linked and disseminated across the Internet [8, 9]:
@@ -55,21 +55,21 @@ In essence, all information published in HTML documents is taken to different lo
  
 But Where Do I Start?
  
-
-                                                     Fıgure 1
+[[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
+                                                   
  
  
 The Semantic Web should embrace these issues and Linked Data researchers. On the contrary, even in such cases we will need to find good performing technical and methodological solutions. And at the same time, we need to begin to cultivate the best practices that will ease some problems in data publishing and facilitate the development of technical solutions. Moreover, previously described then argumentation, linked data sets Semantic Web and overall computer / information to communicate in an understandable way for researchers and practitioners outside of science, it is clear that we need a way to images and documents.
  
 
-1.2.2) WordNet
+**1. 2. 2.  WordNet
 Many methods for considering the semantics of the document use WordNet synonymously. However, WordNet-based clustering methods are based solely on one-time text analysis, not sentence-based analysis. In addition, these methods use synonyms to define concepts, to calculate concept frequencies, and to discover only hypernymia; they do not think about other semantic relationships. To solve these problems [3], authors have combined the perception of namespaces and WorNet. This integration helps to discover documents more semantically for cluster purposes [4]. Fig. 1 shows a part of such a hierarchical semantic knowledge base [6].
 Fig.2:
  
  
  
  
-2)Referances
+**2. Referances
 [1]  N.Y. Saiyad,H.B. Prajapati, and V.K. Dabhi. "A survey of Document Clustering using Semantic Approach"International Conference on Electrical, Electronics, and Optimization Techniques (ICEEOT) - 2016
 [2]Biomedical Knowledge Engineering Laboratory, BK21 College of Dentistry, Seoul National University, 28 Yeongeon-dong, Jongro-gu, Seoul 110-810, Republic of Korea
 [3] Hai-Tao Zheng, Bo-Yeong Kang, Hong-Gee Kim, “Exploiting noun phrases and semantic relationships for text document clustering” , Journal of Information Sciences, Vol. 179, Issue 13, pp. 2249-2262, Jun. 2009
