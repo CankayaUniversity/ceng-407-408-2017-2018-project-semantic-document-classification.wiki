@@ -62,27 +62,42 @@ But Where Do I Start?
 The Semantic Web should embrace these issues and Linked Data researchers. On the contrary, even in such cases we will need to find good performing technical and methodological solutions. And at the same time, we need to begin to cultivate the best practices that will ease some problems in data publishing and facilitate the development of technical solutions. Moreover, previously described then argumentation, linked data sets Semantic Web and overall computer / information to communicate in an understandable way for researchers and practitioners outside of science, it is clear that we need a way to images and documents.
  
 
-**1. 2. 2.  WordNet
+** 1. 2. 2.  WordNet
 Many methods for considering the semantics of the document use WordNet synonymously. However, WordNet-based clustering methods are based solely on one-time text analysis, not sentence-based analysis. In addition, these methods use synonyms to define concepts, to calculate concept frequencies, and to discover only hypernymia; they do not think about other semantic relationships. To solve these problems [3], authors have combined the perception of namespaces and WorNet. This integration helps to discover documents more semantically for cluster purposes [4]. Fig. 1 shows a part of such a hierarchical semantic knowledge base [6].
  
  
  
  
-**2. Referances
+** 2. Referances
 [1]  N.Y. Saiyad,H.B. Prajapati, and V.K. Dabhi. "A survey of Document Clustering using Semantic Approach"International Conference on Electrical, Electronics, and Optimization Techniques (ICEEOT) - 2016
+
 [2]Biomedical Knowledge Engineering Laboratory, BK21 College of Dentistry, Seoul National University, 28 Yeongeon-dong, Jongro-gu, Seoul 110-810, Republic of Korea
+
 [3] Hai-Tao Zheng, Bo-Yeong Kang, Hong-Gee Kim, “Exploiting noun phrases and semantic relationships for text document clustering” , Journal of Information Sciences, Vol. 179, Issue 13, pp. 2249-2262, Jun. 2009
+
 [4] N.Shah and S. Mahajan "Semantic based Document Clustering: A Detailed Review",International Journal of Computer Applications (0975 – 8887) Volume 52– No.5, August 2012
+
 [5] S Yumusak, E Dogdu, H Kodaz, A Kamilaris, PY Vandenbussche IEICE TRANSACTIONS on Information and Systems 100 (4), 758-767 
+
 [6] Wei Song, Cheng Hua Li, Soon Cheol Park, “Genetic algorithm for text clustering using ontology and evaluating the validity of various semantic similarity,” Journal of Expert Systems with Applications, Vol. 36, Issue 5, pp. 9095-9104, Jul. 2009 
+
 [7] Fahad, S. A., &amp; Yafooz, W. M. (2017). Review on Semantic Document Clustering. International Journal of Contemporary Computer Research, 1(1), 14-30. 
+
 [8]  T. Berners-Lee, “Linked Data,” The World Wide Web Consortium (W3C), 27 07 2006. http://www.w3.org/DesignIssues/LinkedData.html.
+
 [9]  A. Hogan, J. Umbrich, A. Harth, R. Cyganiak, A. Polleres ve S. Decker, “An empirical survey of Linked Data conformance,” Web Semantics: Science, Services and Agents on the World Wide Web, no. 14, pp. 14-44, 2012.
+
 [10]  M. S. Marshall, R. Boyce, H. F. Deus, J. Zhao, E. L. Willighagen, M. Samwald, E. Pichler, J. Hajagos, E. Prud’hommeaux ve S. Stephens, “Emerging practices for mapping and linking life sciences data using RDF — A case series,” Web Semantics: Science, Services and Agents on the World Wide Web, cilt 14, pp. 2-13, 2012.
+
 [11] C. Bouras and V. Tsogkas. W-kmeans: clustering news articles using wordNet. Knowledge-Based and Intelligent Information and Engineering Systems, pages 379–388, 2010.
+
 [12] C. Bouras and V. Tsogkas. A clustering technique for news articles using WordNet. Knowledge-Based Systems, 36:115 128, 2012.
+
 [13] C.-W. Kim and S. Park. Enhancing text document clustering using nonnegative matrix factorization and wordnet. Journal of information and communication convergence engineering, 11(4):241–246, 2013.
+
 [14] C. Bizer, T. Heath, K. Idehen, and T. Berners-Lee. Linked data on the web (ldow2008). In Proceedings of the 17th international conference on World Wide Web, pages 1265–1266. ACM, 2008.
+
 [15] C. Bizer, T. Heath, and T. Berners-Lee. Linked data-the story so far. Semantic Services, Interoperability and Web Applications: Emerging Concepts, pages 205–227, 2009.
+
 [16] S. Yumusak, E. Dogdu, H. Kodaz, and A. Kamilaris. Spend: Linked data sparql endpoints discovery using search engines. arXiv preprint arXiv:1608.02761, 2016.
  
