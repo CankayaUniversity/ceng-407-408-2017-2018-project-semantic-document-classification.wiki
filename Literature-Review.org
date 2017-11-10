@@ -1,8 +1,9 @@
 #+BEGIN_QUOTE
-  Semantic Document Classification
-    Nihan GÜMÜŞ   - 201311023
-    Merve UĞUR    - 201211051
-    Mustafa Güngör- 201211026
+   
+     **Semantic Document Classification
+==Nihan GÜMÜŞ   - 201311023
+Merve UĞUR    - 201211051
+Mustafa Güngör- 201211026
 #+END_QUOTE 
 
 
