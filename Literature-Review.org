@@ -40,10 +40,10 @@ All data that is shared by these four rules, known as bound data policies, becom
  
 There are general web-based browsers (eg Disco, Marbles, Tab, and Zitgist) for various linked data, and various data warehouses work with data associated with arbitrary domain names (eg FactForge, Falcons, Sindice, Sig.ma, Swoogle, SWSE, and Watson), but a real scanner has not been developed yet [9].
 Connected data is an approach to data integration. It uses ontologies, terminologies, URIs, and RDF to access information about a piece of semantic and semantic web. Linked records are published because they provide the following potential use cases and the like [10].
-• Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
-• Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
-• Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms. Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
-• Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
+* Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
+* Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
+* Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms. Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
+* Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
  
 The Web contains a lot of information, but generally the raw data is not itself - if it is made entirely from a database from a website, there is not only HTML documentation generated from the data. Thus, the semantic web, in various ways to address this issue aims to change the Internet:
 ✓ Open the data network to AI process (web start thinking a little).
@@ -64,7 +64,6 @@ The Semantic Web should embrace these issues and Linked Data researchers. On the
 
 **1. 2. 2.  WordNet
 Many methods for considering the semantics of the document use WordNet synonymously. However, WordNet-based clustering methods are based solely on one-time text analysis, not sentence-based analysis. In addition, these methods use synonyms to define concepts, to calculate concept frequencies, and to discover only hypernymia; they do not think about other semantic relationships. To solve these problems [3], authors have combined the perception of namespaces and WorNet. This integration helps to discover documents more semantically for cluster purposes [4]. Fig. 1 shows a part of such a hierarchical semantic knowledge base [6].
-Fig.2:
  
  
  
