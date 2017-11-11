@@ -76,7 +76,7 @@ Many methods for considering the semantics of the document use WordNet synonymou
  
  
  
-** 2. Referances
+** 2. References
 [1]  N.Y. Saiyad,H.B. Prajapati, and V.K. Dabhi. "A survey of Document Clustering using Semantic Approach"International Conference on Electrical, Electronics, and Optimization Techniques (ICEEOT) - 2016
 
 [2]Biomedical Knowledge Engineering Laboratory, BK21 College of Dentistry, Seoul National University, 28 Yeongeon-dong, Jongro-gu, Seoul 110-810, Republic of Korea
