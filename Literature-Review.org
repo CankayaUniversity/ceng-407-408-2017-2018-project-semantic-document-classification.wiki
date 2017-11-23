@@ -38,9 +38,13 @@ Document clustering and subject modeling are two interrelated tasks that can be 
 The connected data correlates the data and removes the existing interference between the data. Semantic questions can be answered by giving meaning to data in Linked Data. With Linked Data, data is shared in a format that computers can automatically understand from texts that people can understand [8].
  
 The data community, based on semantic web standards, has established a set of principles for data that are linked and disseminated across the Internet [8, 9]:
+
 • URIs are used as names for objects.
+
 • HTTP URIs are used to search for this name so users can search for that name.
+
 • When someone calls a URI, useful information about standards (RDF, SPARQL) is provided.
+
 • Links to other URIs are included so that more can be discovered.
  
 All data that is shared by these four rules, known as bound data policies, becomes part of the universal data space. The easiest way to create linked data in one file is to use a URI pointing to the other [8].
@@ -53,10 +57,15 @@ Connected data is an approach to data integration. It uses ontologies, terminolo
 *Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
  
 The Web contains a lot of information, but generally the raw data is not itself - if it is made entirely from a database from a website, there is not only HTML documentation generated from the data. Thus, the semantic web, in various ways to address this issue aims to change the Internet:
-✓ Open the data network to AI process (web start thinking a little).
-✓ Companies, organizations and individuals to promote data publishing freely in an open standard format.
-✓ Businesses, encouraging them to use the data that is already available on the web (data send / receive).
-✓ In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. Humanity today compared to the enormous benefits of automated tools and software needed to provide research on the internet.
+
+ • Open the data network to AI process (web start thinking a little).
+
+ • Companies, organizations and individuals to promote data publishing freely in an open standard format.
+
+ • Businesses, encouraging them to use the data that is already available on the web (data send / receive).
+
+ • In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. Humanity today compared to the enormous benefits of automated tools and software needed to provide research on the internet.
+
 In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. The benefits of automatic research, which humans have to offer on the Internet compared to today's tools and software, are enormous.
  
  
