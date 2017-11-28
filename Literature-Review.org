@@ -13,7 +13,7 @@
 10 Nov 2017
 
 ** Abstract
-Over the last three to four years efforts have been made in applying the semantics to document clustering. A detailed and detailed examination of the methods of clustering more than 10 semantic document clusters has been presented. In the meantime, semantic similarity measures are explained. Word embedding (word2vec) will be used. Tensorflow to be used for machine learning.
+Over the last three to four years efforts have been made in applying the semantics to document clustering. Detailed examination of the methods of clustering more than 10 semantic document clusters has been presented. In the meantime, semantic similarity measures are explained. Word embedding (word2vec) will be used. Tensorflow to be used for machine learning.
 
 
 ** Introduction
