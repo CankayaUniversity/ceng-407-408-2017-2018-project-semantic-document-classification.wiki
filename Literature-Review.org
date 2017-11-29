@@ -27,7 +27,7 @@ There are billions of text documents that can not be searched efficiently becaus
 
 
 ** 1. 1. Word Embedded System
-Word anchoring techniques are based on similarities in the syntax of the words in documents on classified documents. This does not work in most cases. For example, a document that talks about the "president" of a company and the "president" of a country can also be categorized incorrectly. For example, a document that talks about Trump and another document that talks about Putin should be similarly classified (talks on heads of state), but word declarations could not capture so-called similarities.
+Earlier methods to classify text documents utilized different “word embedding” techniques. These techniques depend on the syntactic similarities of words in the documents. This does not work in many cases. For example a document talking about the “president” of a company and another document talking about the “president” of a country may be classified as similar incorrectly. Or a document talking about Trump and another document talking about Putin should be classified as similar (talking about presidents of countries), but they are not, due to word representations does not capture the semantic similarities.
  
  
 ** 1. 2. Semantic Document Clustering
