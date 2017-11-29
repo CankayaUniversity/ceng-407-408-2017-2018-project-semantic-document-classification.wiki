@@ -78,7 +78,7 @@ The Semantic Web should embrace these issues and Linked Data researchers. On the
  
 
 ***  1. 2. 2.  WordNet
-Many methods for considering the semantics of the document use WordNet synonymously. However, WordNet-based clustering methods are based solely on one-time text analysis, not sentence-based analysis. In addition, these methods use synonyms to define concepts, to calculate concept frequencies, and to discover only hypernymia; they do not think about other semantic relationships. To solve these problems [3], authors have combined the perception of namespaces and WorNet. This integration helps to discover documents more semantically for cluster purposes [4]. in Figure1, shows a part of such a hierarchical semantic knowledge base [6].
+Semantic document similarity-based classification is a technique in intelligent document classification. Some methods utilize word relationships (like WordNet relationships), or named-entity recognition (NER)-based entity matching techniques for semantic document classification. Many methods for considering the semantics of the document use WordNet synonymously. However, WordNet-based clustering methods are based solely on one-time text analysis, not sentence-based analysis. In addition, these methods use synonyms to define concepts, to calculate concept frequencies, and to discover only hypernymia; they do not think about other semantic relationships. To solve these problems [3], authors have combined the perception of namespaces and WorNet. This integration helps to discover documents more semantically for cluster purposes [4]. in Figure1, shows a part of such a hierarchical semantic knowledge base [6]. 
  
  
  
