@@ -9,13 +9,13 @@
     Mustafa Güngör- 201211026
 #+END_EXAMPLE
 *** Table Of Content
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/_edit#1introduction][1. Introduction]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#1introduction][1. Introduction]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/_edit#2-overall-description][2. Overall Description]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#2-overall-description][2. Overall Description]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/_edit#3-requirement-specification][3. Requirement Specification]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#3-requirement-specification][3. Requirement Specification]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/_edit#4-references][4. References]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]
 * 1.Introduction
 ***  1.1 Purpose
 *** 1.2 Scope of Project
