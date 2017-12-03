@@ -46,37 +46,22 @@ Semantic document classification is a difficult problem due to the wide variety 
 
 *** 2. 1. 1.  Linked Data
 The connected data correlates the data and removes the existing interference between the data. Semantic questions can be answered by giving meaning to data in Linked Data. With Linked Data, data is shared in a format that computers can automatically understand from texts that people can understand [8].
- 
-The data community, based on semantic web standards, has established a set of principles for data that are linked and disseminated across the Internet [8, 9]:
 
-• URIs are used as names for objects.
-
-• HTTP URIs are used to search for this name so users can search for that name.
-
-• When someone calls a URI, useful information about standards (RDF, SPARQL) is provided.
-
-• Links to other URIs are included so that more can be discovered.
- 
-All data that is shared by these four rules, known as bound data policies, becomes part of the universal data space. The easiest way to create linked data in one file is to use a URI pointing to the other [8].
- 
 There are general web-based browsers (eg Disco, Marbles, Tab, and Zitgist) for various linked data, and various data warehouses work with data associated with arbitrary domain names (eg FactForge, Falcons, Sindice, Sig.ma, Swoogle, SWSE, and Watson), but a real scanner has not been developed yet [9].
 Connected data is an approach to data integration. It uses ontologies, terminologies, URIs, and RDF to access information about a piece of semantic and semantic web. Linked records are published because they provide the following potential use cases and the like [10].
+
 *Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
+
 *Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
-*Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms. Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
+
+*Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms.
+
+*Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
+
 *Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
- 
-The Web contains a lot of information, but generally the raw data is not itself - if it is made entirely from a database from a website, there is not only HTML documentation generated from the data. Thus, the semantic web, in various ways to address this issue aims to change the Internet:
-
- • Open the data network to AI process (web start thinking a little).
-
- • Companies, organizations and individuals to promote data publishing freely in an open standard format.
-
- • Businesses, encouraging them to use the data that is already available on the web (data send / receive).
-
- • In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. Humanity today compared to the enormous benefits of automated tools and software needed to provide research on the internet.
 
 This section describes the methodology used in this study and the test environment described in detail. Our approach includes the following steps:
+
 1) Named entities, types, linked data entries (in this case links to DBpedia).
 2) using linked data categories for in DBpedia's assets expand hierarchically.
 3) each document vector of of words, represented as entities, linked data entities.
@@ -86,6 +71,7 @@ This section describes the methodology used in this study and the test environme
 The proposed method are summarized in Algorithm 1. For a given set D, D before each document in Alchemy are described with API6. Defines the named entities in the document description process and, at the same time, the corresponding
 DBpedia has a corresponding element in the linked data for organizations (DBpedia) URIs. The result is given in an XML document per document request. Algorithm, then to find the linked data URIs parses XML documents. Each URI
 then kolette: broader and dc: DBpedia DataSet by using the terms predicate types (an ending noktası7) 5 level hierarchically by querying is expanded. This expansion is an example, in Figure 1, Albert Enstein's category 5 level categories.
+
 Were represented in DBpedia.
 3) each document vector of of words, represented as entities, linked data entities.
 4) calculate the similarity between Entities.
