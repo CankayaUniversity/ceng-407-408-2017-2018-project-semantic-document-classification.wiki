@@ -76,8 +76,21 @@ The Web contains a lot of information, but generally the raw data is not itself 
 
  • In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. Humanity today compared to the enormous benefits of automated tools and software needed to provide research on the internet.
 
-In essence, all information published in HTML documents is taken to different locations and allowed to define allowed data models for processing and searching all of them as a database. The benefits of automatic research, which humans have to offer on the Internet compared to today's tools and software, are enormous.
- 
+This section describes the methodology used in this study and the test environment described in detail. Our approach includes the following steps:
+1) Named entities, types, linked data entries (in this case links to DBpedia).
+2) using linked data categories for in DBpedia's assets expand hierarchically.
+3) each document vector of of words, represented as entities, linked data entities.
+4) calculate the similarity between Entities.
+5) Being the distance between documents using the similarity matrix math.
+6) distance (similarity) apply hierarchical clustering and cluster news matrix documentation.
+The proposed method are summarized in Algorithm 1. For a given set D, D before each document in Alchemy are described with API6. Defines the named entities in the document description process and, at the same time, the corresponding
+DBpedia has a corresponding element in the linked data for organizations (DBpedia) URIs. The result is given in an XML document per document request. Algorithm, then to find the linked data URIs parses XML documents. Each URI
+then kolette: broader and dc: DBpedia DataSet by using the terms predicate types (an ending noktası7) 5 level hierarchically by querying is expanded. This expansion is an example, in Figure 1, Albert Enstein's category 5 level categories.
+Were represented in DBpedia.
+3) each document vector of of words, represented as entities, linked data entities.
+4) calculate the similarity between Entities.
+5) Being the distance between documents using the similarity matrix math.
+6) distance (similarity) apply hierarchical clustering and cluster news matrix documentation.
  
  
 [[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
@@ -90,7 +103,7 @@ The Semantic Web should embrace these issues and Linked Data researchers. On the
 
 
 ** 4. Conclusion
- 
+    
 ** 5. References
 [1]  N.Y. Saiyad,H.B. Prajapati, and V.K. Dabhi. "A survey of Document Clustering using Semantic Approach"International Conference on Electrical, Electronics, and Optimization Techniques (ICEEOT) - 2016
 
