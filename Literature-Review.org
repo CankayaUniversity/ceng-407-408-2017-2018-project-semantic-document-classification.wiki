@@ -47,7 +47,6 @@ Documents for information to represent bases, especially "linked data" using the
 
 ** Word Embedding-based Document Clustering
 
-##Mustafa
 ***  2. 1.  WordNet
 Ontologies such as WordNet have been used to improve clustering and semantic relationships. WordNet-based clustering methods are often based on the analysis of single-word texts. They do not do sentence-based analysis [2]. Some methods rely on NER-based entity matching techniques for word relationships (such as WorNet associations) or semantic document classification. In previous methods, various methods of “embedding words” were used to classify text documents.
 
