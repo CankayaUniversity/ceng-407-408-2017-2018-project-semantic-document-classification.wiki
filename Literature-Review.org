@@ -20,7 +20,7 @@ The web is big and there are billions of text documents that cannot be searched 
 The purpose of a semantic document classification is to logically categorize web documents containing a common semantic classification into a single semantic document classification. News aggregation is particularly important for applications such as Web search engines. In recent years news and media organs have gone to the Web, and Web-based news distribution is growing rapidly. clustering of classification or news articles is therefore important for many people.
 Recent studies in text clustering, external knowledge bases such as WordNet, to understand concepts for documents and / or to identify named entities began to use as reference, [11], [12], [13]. In this approach, the documents are searched for and used in specific assets or sources of external information banks, documents are presented and then considered as documents documents, with regard to law same or similar personalities and relationships included, are measured to a number of metrics. "Linked Data" is therefore a first type of external reference source. Linked data was first defined by Tim Berners-Lee and introduced "structured data published on the Web and best practices for publication" [14], [15].
 
-Recent work in the text clusters has begun to focus on the use of external knowledge bases such as WordNet or DBpedia. WordNet is a lexical database of English words grouped in synonymic concept sets [16]. These clusters are connected by meaningful phrase links that help to find similarities between documents that use different terminologies but use similar meanings. DBpedia is one of the largest linked data sources in the Linked Open Data (LOD) cloud. It is extracted from Wikimedia data and used in various studies.
+Recent work in the text clusters has begun to focus on the use of external knowledge bases such as WordNet or DBpedia. WordNet is a lexical database of English words grouped in synonymic concept sets [16]. These clusters are connected by meaningful phrase links that help to find similarities between documents that use different terminologies but use similar meanings. DBpedia is one of the largest linked data sources in the Linked Open Data (LOD) cloud. It is extracted from Wikimedia data and used in various studies [18].
 
 ** 1. Document Clustering
 
@@ -125,4 +125,6 @@ The Semantic Web should embrace these issues and Linked Data researchers. On the
 
 [17] Stanchev, L. (2016, February). Semantic document clustering using a similarity graph. In Semantic Computing
 (ICSC), 2016 IEEE Tenth International Conference on (pp. 1-8). IEEE.
+
+[18]  M. M.Yücesan and E. Doğdu.(n.d.) New Clustering Using Linked Data Resources and Their Relations, pages 2.
  
