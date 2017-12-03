@@ -33,6 +33,8 @@ Documents for information to represent bases, especially "linked data" using the
 
 
 ** Word Embedding-based Document Clustering
+
+##Mustafa
 ***  2. 1.  WordNet
 Ontologies such as WordNet have been used to improve clustering and semantic relationships. WordNet-based clustering methods are often based on the analysis of single-word texts. They do not do sentence-based analysis [2]. Some methods rely on NER-based entity matching techniques for word relationships (such as WorNet associations) or semantic document classification. In previous methods, various methods of “embedding words” were used to classify text documents.
 
@@ -54,15 +56,11 @@ Connected data is an approach to data integration. It uses ontologies, terminolo
                                                    
               Figure1. Where Do I Start?
 
-*Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
-
-*Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
-
-*Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms.
-
-*Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
-
-*Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
+1. Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
+1. Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
+1. Semantic Normalization: A computer scientist deals with indexing an existing RDF dataset using a set of common ontologies. The data set is then queried using ontological terms.
+1. Discoverability: A biologist would like to find out what is appropriate both as published results, as raw data, and as tissue libraries in a semantic web that relates to a variety of proteins, genes, or chemical components.
+1. Association: A pharmaceutical company wants to use SPARQL to obtain data from sources scattered from one end of the enterprise to another.
 
 This section describes the methodology used in this study and the test environment described in detail. Our approach includes the following steps:
 
