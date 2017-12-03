@@ -50,6 +50,10 @@ The connected data correlates the data and removes the existing interference bet
 There are general web-based browsers (eg Disco, Marbles, Tab, and Zitgist) for various linked data, and various data warehouses work with data associated with arbitrary domain names (eg FactForge, Falcons, Sindice, Sig.ma, Swoogle, SWSE, and Watson), but a real scanner has not been developed yet [9].
 Connected data is an approach to data integration. It uses ontologies, terminologies, URIs, and RDF to access information about a piece of semantic and semantic web. Linked records are published because they provide the following potential use cases and the like [10].
 
+[[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
+                                                   
+              Figure1. Where Do I Start?
+
 *Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
 
 *Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
@@ -68,24 +72,20 @@ This section describes the methodology used in this study and the test environme
 4) calculate the similarity between Entities.
 5) Being the distance between documents using the similarity matrix math.
 6) distance (similarity) apply hierarchical clustering and cluster news matrix documentation.
+
 The proposed method are summarized in Algorithm 1. For a given set D, D before each document in Alchemy are described with API6. Defines the named entities in the document description process and, at the same time, the corresponding
 DBpedia has a corresponding element in the linked data for organizations (DBpedia) URIs. The result is given in an XML document per document request. Algorithm, then to find the linked data URIs parses XML documents. Each URI
-then kolette: broader and dc: DBpedia DataSet by using the terms predicate types (an ending noktası7) 5 level hierarchically by querying is expanded. This expansion is an example, in Figure 1, Albert Enstein's category 5 level categories.
+then kolette: broader and dc: DBpedia DataSet by using the terms predicate types (an ending point 7) 5 level hierarchically by querying is expanded. 
 
+[[https://html2-f.scribdassets.com/ohohlv9c5h4bgi/images/3-165477c2f2.png]]
+
+              Figure2. Albert Einstein's category
+
+This expansion is an example, in Figure 2, Albert Einstein's category 5 level categories.
 Were represented in DBpedia.
-3) each document vector of of words, represented as entities, linked data entities.
-4) calculate the similarity between Entities.
-5) Being the distance between documents using the similarity matrix math.
-6) distance (similarity) apply hierarchical clustering and cluster news matrix documentation.
  
- 
-[[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
-                                                   
-              Figure1. Where Do I Start?
  
 The Semantic Web should embrace these issues and Linked Data researchers. On the contrary, even in such cases we will need to find good performing technical and methodological solutions. And at the same time, we need to begin to cultivate the best practices that will ease some problems in data publishing and facilitate the development of technical solutions. Moreover, previously described then argumentation, linked data sets Semantic Web and overall computer / information to communicate in an understandable way for researchers and practitioners outside of science, it is clear that we need a way to images and documents.
-
-
 
 
 ** 4. Conclusion
