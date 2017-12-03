@@ -13,7 +13,7 @@
 10 Nov 2017
 
 ** Abstract
-The web is big and there are billions of text documents that cannot be searched efficiently because of the inadequacies of the current methods to classify, relate or understand the text automatically and intelligently. Most of the current efforts depend of the word vector representation of text documents, and since this does not involve any semantics, the classification methods are not very accurate. In this project we will investigate existing or currently being developed novel methods in semantic classification of text documents, test and extend them, and also develop new semantic methods to classify documents more accurately and compare all methods extensively.Over the last three to four years efforts have been made in applying the semantics to document clustering. Detailed examination of the methods of clustering more than 10 semantic document clusters has been presented. In the meantime, semantic similarity measures are explained. Word embedding (word2vec) will be used. Tensorflow to be used for machine learning.
+The web is big and there are billions of text documents that cannot be searched efficiently because of the inadequacies of the current methods to classify, relate or understand the text automatically and intelligently. Most of the current efforts depend of the word vector representation of text documents, and since this does not involve any semantics, the classification methods are not very accurate. In this project we will investigate existing or currently being developed novel methods in semantic classification of text documents, test and extend them, and also develop new semantic methods to classify documents more accurately and compare all methods extensively.
 
 
 ** Introduction
