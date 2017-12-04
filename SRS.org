@@ -21,6 +21,12 @@
 The purpose of a semantic document classification is to logically categorize web documents containing a common semantic classification into a single semantic document classification.
 *** 1.2 Scope of Project
 *** 1.3 Glosarry
+
+| *Term*  | *Definition* |
+| Participant | The user who interact with the documents classified by the semantic approach. |
+| Stakeholders  | Any person who has contribution in the project.  |
+| Web Site Environment  | The loaded documents, the results of the tested data, and the environment in which access to the classified data is provided.  |
+
 *** 1.4 Overview of the Document
 The second part of the document describes functionalities of Semantic Document Classification project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification part. Requirement Specification part is written for software developers and details of the functionality of the project are described in technical terms.
 
