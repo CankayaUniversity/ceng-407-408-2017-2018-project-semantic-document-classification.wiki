@@ -26,7 +26,7 @@
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/Literature-Review/#references][References]]
  
 ** Abstract
-The web is big and there are billions of text documents that cannot be searched efficiently because of the inadequacies of the current methods to classify, relate or understand the text automatically and intelligently. Most of the current efforts depend of the word vector representation of text documents, and since this does not involve any semantics, the classification methods are not very accurate. In this project we will investigate existing or currently being developed novel methods in semantic classification of text documents, test and extend them, and also develop new semantic methods to classify documents more accurately and compare all methods extensively.
+The web is big and there are billions of text documents that cannot be searched efficiently because of the inadequacies of the current methods to classify, relate or understand the text automatically and intelligently. Most of the current efforts depend of the word vector representation of text documents, and since this does not involve any semantics, the classification methods are not very accurate. In this project we will investigate existing or currently being developed novel methods in semantic classification of text documents, test and extend them, and also develop new semantic methods to classify documents more accurately and compare all methods extensively. some methods are mentioned below. These are separated into semantic and word embedding. The semantic approach involves linked data. Word embedding approach includes WordNet and DBpedia methods.
 
 
 ** Introduction
