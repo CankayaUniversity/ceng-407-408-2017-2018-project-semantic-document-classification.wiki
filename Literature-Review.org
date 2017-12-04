@@ -37,6 +37,7 @@ Recent work in the text clusters has begun to focus on the use of external knowl
 
 ** 1. Document Clustering
 
+Document clustering is an application that allows you to perform cluster analysis on text documents. The document clustering process includes and uses identifiers and conventions of these identifiers. The identifiers of the words in the cluster are recognized. Document clustering is also thought of as a bag of document words. Semantical meanings of the words are ignored. The meaning of the words is important to cluster the right document. Document clustering can be done by semantic approach because it looks at the semantic relation between words.
 
 ** [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/Literature-Review/#word-embedding-based-document-clustering][2. Word Embedding]]
 
