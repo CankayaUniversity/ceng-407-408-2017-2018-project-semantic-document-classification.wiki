@@ -23,6 +23,8 @@ The purpose of a semantic document classification is to logically categorize web
 *** 1.3 Glosarry
 *** 1.4 References
 *** 1.5 Overview of the Document
+The second part of the document describes functionalities of Semantic Document Classification project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification part. Requirement Specification part is written for software developers and details of the functionality of the project are described in technical terms.
+
 * 2. Overall Description
 * 3. Requirement Specification
 * 4. References
