@@ -21,7 +21,26 @@
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#2-overall-description][2. Overall Description]]*
 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#21-product-perspective][2.1 Product Perspective]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#211-development-methodology][2.1.1 Development Methodology]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#22-user-characteristic][2.2 User Characteristic]]
+
+
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#3-requirement-specification][3. Requirement Specification]]*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#31-external-interface-requirements][3.1 External Interface Requirements]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#311-user-interface][3.1.1 User Interface]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#312-hardware-interfaces][3.1.2 Hardware Interfaces]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#313-software-interfaces][3.1.3 Software Interfaces]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#314-communications-interfaces][3.1.4 Communications Interfaces]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#32-functional-requirements][3.2 Functional Requirements]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]*
 * 1.Introduction
@@ -41,19 +60,45 @@ There are billions of text documents that cannot be searched efficiently because
 The second part of the document describes functionalities of Semantic Document Classification project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification part. Requirement Specification part is written for software developers and details of the functionality of the project are described in technical terms.
 
 * 2. Overall Description
-[[https://i.hizliresim.com/V31z2q.png]]
+** 2.1 Product Perspective
+*** 2.1.1 Development Methodology
+For developing the project, we have planned to use Scrum which is an agile software development methodology. Thanks to the Agile method, project productivity, ability of the project to adapt to the variables in a fast way, project quality, excessive interaction among the team members and the delivery speed of the project increases. At the first appearance Scrum is an administrative model which has simple rules. It is applied for software projects which are open to changes and in which the requirements are not clearly specified.
 
-[[https://i.hizliresim.com/7yr1oW.png]]
+Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 minutes. Project process are divided into sprints and these sprints has to be at fixed length. Scrum demonstrates the progress of the project in a clear and continuous way. At the end of each sprint some part of the project is completed and delivered to the client. The most significant advantage is the short sprints and dealing with the changes thanks to the feedbacks in an efficient way.Because of these, Scrum is going to be suitable for our project.
 
-[[https://i.hizliresim.com/Dy054v.png]]
+** 2.2 User Characteristic
 
-[[https://i.hizliresim.com/3pnlo0.png]]
-
-[[https://i.hizliresim.com/0GopBL.png]]
-
-[[https://i.hizliresim.com/GyO4y3.png]]
-
-[[https://i.hizliresim.com/o6RN6R.png]]
 * 3. Requirement Specification
+** 3.1 External Interface Requirements
+*** 3.1.1 User Interface
+The user interface will be worked on web application.
+
+1. [[https://i.hizliresim.com/V31z2q.png]]
+
+1. [[https://i.hizliresim.com/7yr1oW.png]]
+
+1. [[https://i.hizliresim.com/Dy054v.png]]
+
+1. [[https://i.hizliresim.com/3pnlo0.png]]
+
+1. [[https://i.hizliresim.com/0GopBL.png]]
+
+1. [[https://i.hizliresim.com/GyO4y3.png]]
+
+1. [[https://i.hizliresim.com/o6RN6R.png]]
+
+*** 3.1.2 Hardware Interfaces
+
+There is no external hardware interface requirement.
+
+*** 3.1.3 Software Interfaces
+
+There is no external software interface requirement.
+
+*** 3.1.4 Communications Interfaces
+
+There is no external communication interface requirement.
+
+** 3.2 Functional Requirements
 
 * 4. References
