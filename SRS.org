@@ -42,6 +42,18 @@ The second part of the document describes functionalities of Semantic Document C
 
 * 2. Overall Description
 [[https://i.hizliresim.com/V31z2q.png]]
+
+[[https://i.hizliresim.com/7yr1oW.png]]
+
+[[https://i.hizliresim.com/Dy054v.png]]
+
+[[https://i.hizliresim.com/3pnlo0.png]]
+
+[[https://i.hizliresim.com/0GopBL.png]]
+
+[[https://i.hizliresim.com/GyO4y3.png]]
+
+[[https://i.hizliresim.com/o6RN6R.png]]
 * 3. Requirement Specification
 
 * 4. References
