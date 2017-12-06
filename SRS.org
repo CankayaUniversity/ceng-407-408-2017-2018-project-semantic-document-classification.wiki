@@ -41,7 +41,7 @@ There are billions of text documents that cannot be searched efficiently because
 The second part of the document describes functionalities of Semantic Document Classification project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification part. Requirement Specification part is written for software developers and details of the functionality of the project are described in technical terms.
 
 * 2. Overall Description
-[[[url=https://hizliresim.com/V31z2q][img]https://i.hizliresim.com/V31z2q.png[/img][/url]]]
+[[https://i.hizliresim.com/V31z2q.png]]
 * 3. Requirement Specification
 
 * 4. References
