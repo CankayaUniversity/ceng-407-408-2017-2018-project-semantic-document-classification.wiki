@@ -73,19 +73,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 *** 3.1.1 User Interface
 The user interface will be worked on web application.
 
-1. [[https://i.hizliresim.com/V31z2q.png]]
 
-1. [[https://i.hizliresim.com/7yr1oW.png]]
-
-1. [[https://i.hizliresim.com/Dy054v.png]]
-
-1. [[https://i.hizliresim.com/3pnlo0.png]]
-
-1. [[https://i.hizliresim.com/0GopBL.png]]
-
-1. [[https://i.hizliresim.com/GyO4y3.png]]
-
-1. [[https://i.hizliresim.com/o6RN6R.png]]
 
 *** 3.1.2 Hardware Interfaces
 
