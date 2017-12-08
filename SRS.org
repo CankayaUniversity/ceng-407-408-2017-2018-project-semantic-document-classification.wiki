@@ -42,7 +42,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#32-functional-requirements][3.2 Functional Requirements]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-software-system-attiribute][3.3 Software System Attiribute]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-software-system-attribute][3.3 Software System Attribute]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]*
 * 1.Introduction
@@ -108,6 +108,6 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-** 3.3 Software System Attiribute
+** 3.3 Software System Attribute
 
 * 4. References
