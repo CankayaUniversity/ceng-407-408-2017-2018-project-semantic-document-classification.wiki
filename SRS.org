@@ -42,7 +42,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#32-functional-requirements][3.2 Functional Requirements]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-performance-requirement][3.3 Performance Requirement]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-software-system-attiribute][3.3 Software System Attiribute]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]*
 * 1.Introduction
@@ -80,8 +80,12 @@ The user interface will be worked on web application.
 /Figure 1./ Homepage Interface
 
  [[https://i.hizliresim.com/By53mD.png]]
+
+/Figure 2./ Click the Corpus Button
  
  [[https://i.hizliresim.com/V31mJr.png]]
+
+/Figure 3./ Click the Dataset Button
 
  [[https://i.hizliresim.com/V31d5j.png]]
 
@@ -104,6 +108,6 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-** 3.3 Performance Requirement
+** 3.3 Software System Attiribute
 
 * 4. References
