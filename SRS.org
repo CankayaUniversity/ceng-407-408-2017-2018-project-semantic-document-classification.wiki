@@ -117,21 +117,16 @@ There is no external communication interface requirement.
 *** 3.3.2 Design Constraints
 - Semantic Document Clustering system shall be web application. The system's user interface should be simple for using because if the system to be simple, users can use and understand the system easily. Moreover, developer should implement simple design because the appearance of the system should be simple.
 
-*** 3.3.3 Compliance Standards
-- The system will have suitability in variable names.
-
-- User interface must gave suitable skin.
-
-*** 3.3.4 Usability
+*** 3.3.3 Usability
 - The applcation is intended to be used by people of all ages with a beautiful interface.
 
-*** 3.3.5 Maintainability
+*** 3.3.4 Maintainability
 - The system must be easy to maintain.
 
-*** 3.3.6 Security
+*** 3.3.5 Security
 - Each user will have their own password that are linked to the mails. For this reason, the system will give an error message when an unexpected condition is encountered in a system. Such that no unauthorized user can access unprivileged pages.
 
-*** 3.3.7 Adaptability
+*** 3.3.6 Adaptability
 - The application should be adaptable in different web browser.
 
 * 4. References
