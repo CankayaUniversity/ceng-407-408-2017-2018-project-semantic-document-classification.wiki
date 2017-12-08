@@ -112,7 +112,7 @@ There is no external communication interface requirement.
 *** 3.3.1 Performance Requirement
 - The login information shall be confirmed within a second.
 
-- The app./system should be fasr so every developer care the performance of the system and also it should work in a different operating system.
+- The app./system should be fast so every developer care the performance of the system and also it should work in a different operating system.
 
 *** 3.3.2 Design Constraints
 - Semantic Document Clustering system shall be web application. The system's user interface should be simple for using because if the system to be simple, users can use and understand the system easily. Moreover, developer should implement simple design because the appearance of the system should be simple.
