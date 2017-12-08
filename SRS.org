@@ -109,7 +109,7 @@ There is no external communication interface requirement.
 ** 3.2 Functional Requirements
 
 ** 3.3 Non-Functional Requirements
-*** 3.3.1 Performance Requirement
+*** 3.3.1 Performance 
 - The login information shall be confirmed within a second.
 
 - The app./system should be fast so every developer care the performance of the system and also it should work in a different operating system.
