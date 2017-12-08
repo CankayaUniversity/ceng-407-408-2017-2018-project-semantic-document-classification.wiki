@@ -42,6 +42,8 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#32-functional-requirements][3.2 Functional Requirements]]
 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-performance-requirement][3.3 Performance Requirement]]
+
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]*
 * 1.Introduction
 ***  1.1 Purpose
@@ -101,5 +103,7 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
+
+** 3.3 Performance Requirement
 
 * 4. References
