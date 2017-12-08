@@ -42,7 +42,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#32-functional-requirements][3.2 Functional Requirements]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-software-system-attribute][3.3 Software System Attribute]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#33-non-functional-requirements][3.3 Non-Functional Requirements]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#4-references][4. References]]*
 * 1.Introduction
@@ -108,6 +108,30 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-** 3.3 Software System Attribute
+** 3.3 Non-Functional Requirements
+*** 3.3.1 Performance Requirement
+- The login information shall be confirmed within a second.
+
+- The app./system should be fasr so every developer care the performance of the system and also it should work in a different operating system.
+
+*** 3.3.2 Design Constraints
+- Semantic Document Clustering system shall be web application. The system's user interface should be simple for using because if the system to be simple, users can use and understand the system easily. Moreover, developer should implement simple design because the appearance of the system should be simple.
+
+*** 3.3.3 Compliance Standards
+- The system will have suitability in variable names.
+
+- User interface must gave suitable skin.
+
+*** 3.3.4 Usability
+- The applcation is intended to be used by people of all ages with a beautiful interface.
+
+*** 3.3.5 Maintainability
+- The system must be easy to maintain.
+
+*** 3.3.6 Security
+- Each user will have their own password that are linked to the mails. For this reason, the system will give an error message when an unexpected condition is encountered in a system. Such that no unauthorized user can access unprivileged pages.
+
+*** 3.3.7 Adaptability
+- The application should be adaptable in different web browser.
 
 * 4. References
