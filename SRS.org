@@ -27,6 +27,9 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#22-user-characteristic][2.2 User Characteristic]]
 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#221-participants][2.2.1 Participants]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#222-admin][2.2.2 Admin]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SRS/#3-requirement-specification][3. Requirement Specification]]*
 
@@ -74,7 +77,16 @@ For developing the project, we have planned to use Scrum which is an agile softw
 Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 minutes. Project process are divided into sprints and these sprints has to be at fixed length. Scrum demonstrates the progress of the project in a clear and continuous way. At the end of each sprint some part of the project is completed and delivered to the client. The most significant advantage is the short sprints and dealing with the changes thanks to the feedbacks in an efficient way.Because of these, Scrum is going to be suitable for our project.
 
 ** 2.2 User Characteristic
+*** 2.2.1. Participants
 
+Participant must connect tıo Internet.
+Participant must read and understand English language.
+*** 2.2.2. Admin
+
+Admin must read and understand English language.
+Admin must connect to Internet.
+Admin must know the system because he/she can change the information or do edit in the document.
+Admin must know the semantic document clustering method and word embedding method for classification. If the admin don't know these methods, he/she can't does the edit.
 * 3. Requirement Specification
 ** 3.1 External Interface Requirements
 *** 3.1.1 User Interface
