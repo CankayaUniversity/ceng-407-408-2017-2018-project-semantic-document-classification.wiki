@@ -110,7 +110,7 @@ then kolette: broader and dc: DBpedia DataSet by using the terms predicate types
 
 [[https://html2-f.scribdassets.com/ohohlv9c5h4bgi/images/3-165477c2f2.png]]
 
-              Figure3. Albert Einstein's category
+              /Figure3. Albert Einstein's category/
 
 This expansion is an example, in Figure3, Albert Einstein's category 5 level categories.
 Were represented in DBpedia.
