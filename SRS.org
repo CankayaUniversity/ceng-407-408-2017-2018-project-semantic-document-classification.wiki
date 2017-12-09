@@ -195,6 +195,66 @@ When the user clicks on this button, two options will be available. The first op
 1. If the user choose the Word embedding option, documents cluster using Word embedding method.
 1. The system cluster the added document.
 
+*** Use Case: See Success Score
+*** Diagram:
+
+[[https://i.hizliresim.com/XEzNg6.png]]
+
+*Briefly Description:*
+
+
+
+*Inıtial Step-By-Step Description*
+
+1. 
+1. 
+1. 
+
+*** Use Case: Do Test
+*** Diagram:
+
+[[https://i.hizliresim.com/9DBA13.png]]
+
+*Briefly Description:*
+
+
+
+*Inıtial Step-By-Step Description*
+
+1. 
+1. 
+1. 
+
+*** Use Case: Edit Documents
+*** Diagram:
+
+[[https://i.hizliresim.com/QpdNmZ.png]]
+
+*Briefly Description:*
+
+
+
+*Inıtial Step-By-Step Description*
+
+1. 
+1. 
+1. 
+
+*** Use Case: User Information
+*** Diagram:
+
+[[https://i.hizliresim.com/nJqpnM.png]]
+
+*Briefly Description:*
+
+
+
+*Inıtial Step-By-Step Description*
+
+1. 
+1. 
+1. 
+
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
 - The login information shall be confirmed within a second.
