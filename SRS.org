@@ -118,6 +118,9 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
+[[https://i.hizliresim.com/V3Jzlj.png]]
+
+/Figure7./ Use case Diagram
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
