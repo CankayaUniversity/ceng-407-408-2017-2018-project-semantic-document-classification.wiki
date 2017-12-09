@@ -122,6 +122,8 @@ There is no external communication interface requirement.
 
 /Figure7.Use case Diagram/ 
 
+In /Figure7/,There are two user entries in the semantic document clustering system. One of them is the user who logs in to the system, the other is the administrator who controls the system and the users. There are different options for users and admin.
+
 *Use Case:* Login and Exit
 
 [[https://i.hizliresim.com/1GAZV1.png]]
