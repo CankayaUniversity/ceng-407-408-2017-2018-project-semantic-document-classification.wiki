@@ -87,7 +87,7 @@ Connected data is an approach to data integration. It uses ontologies, terminolo
 
 [[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
                                                    
-              Figure2. Where Do I Start?
+              /Figure2. Semantic Learning Curve/
 
 1. Shareability: A data recorder or publisher standards, a program interface such as SPARQL or resolvable URIs facilitate access to existing data. A scientist wants to have priority access to the database in the research network.
 1. Integration: A developer wants to be able to create and update a list of links between different RDF datasets and easily query between these datasets.
