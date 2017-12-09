@@ -120,7 +120,23 @@ There is no external communication interface requirement.
 ** 3.2 Functional Requirements
 [[https://i.hizliresim.com/V3Jzlj.png]]
 
-/Figure7./ Use case Diagram
+/Figure7.Use case Diagram/ 
+
+Use Case: Login and Exit
+
+[[https://i.hizliresim.com/1GAZV1.png]]
+
+/Figure8.Login and Exit Diagram/
+
+*Briefly Description:*
+Describes the action that are admin and users who wish the use the system can performed(/Figure8/). It can use both admin and user Login and Exit function. In addition, the administrator can use the login function of the diagram as admin.
+
+*Inıtial Step-By-Step Description*
+
+1. User should start with Login.
+1. User mst Login using email and password.
+1. Admin must Login using email and password.
+1. Admin and user can Exit from system.
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
