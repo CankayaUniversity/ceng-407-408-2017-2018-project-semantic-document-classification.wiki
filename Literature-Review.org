@@ -59,6 +59,7 @@ Skip-gram model: The continuous skip-gram model learns by predicting the words i
  
 Both models focus on learning the words given in the context of local use, which is defined by a window of contexts of neighboring words. This window is a configurable parameter of the model.
 The most important benefit of the approach is that it allows high-quality word placements to be learned efficiently, allowing larger burieds to be learned in larger texts.
+
 *Doc2vec *
 Doc2vec is the extension of word2vec to learn about document placements. There are two approaches to this. Doc2vec: Dbow and Dmpv. Dbow works in the same way as skip-gram. While Dbow is a simpler model and ignores word order, dmpv is a more complex model with more parameters. It has been found that Dmvp is a better model as an independent method and others give conflicting results. It has been found that Doc2vec is performing well when using models trained in large external companies and can be further improved using pre-trained word placements. Pre-educated word placementsand hyper-parameter setting, Doc2vec has performed a very strong performance compared to the latest technology document placement approaches, as well as a simple word that embeds both the average and n-gram baseline, and that Doc2vec is particularly powerful was found to perform well.[2] In general, we have seen that Doc2vec performs well and that Dbow is a better model than Dmpv. We found that even when Doc2vec is trained using large external corpus, it performs well and benefits from pre-trained word placements.
 
