@@ -3,5 +3,5 @@ Welcome to the ceng-407-408-project-semantic-document-classification wiki!
 
 * Literature 
 * Software Requirements Specification **(SRS)**
-* [Website](http://NihanGumus.github.io)
+* [Website](https://semanticdocumentclustering.wordpress.com/)
 * Software Design Document **(SDD)**
