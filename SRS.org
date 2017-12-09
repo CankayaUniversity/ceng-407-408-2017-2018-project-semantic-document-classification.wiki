@@ -51,6 +51,9 @@ This document describes the Semantic Document Classification system. The purpose
 *** 1.2 Scope of Project
 There are billions of text documents that cannot be searched efficiently because of the inadequacies of the current methods to classify, relate or understand the text automatically and intelligently. Users want to see how the documents they upload to the system are classified. They may want to see it in addition to the previous data. A system was developed to classify documents in an easy and understandable way so that millions of document problems that can not be non-searchable could be addressed.
 
+There are two user entries in the semantic document clustering system. One of them is the user who logs in to the system, the other is the administrator who controls the system and the users. There are different options for users and admin. Admin can access the information of the users entering the system, access the uploaded file, add and delete files, edit the entered data.
+Users can view existing documents, add new documents, choose a method to classify documents, test documents according to methods, see success rates, search documents. However, users can search for documents by word-based searching.
+
 *** 1.3 Glosarry
 
 | *Term*  | *Definition* |
