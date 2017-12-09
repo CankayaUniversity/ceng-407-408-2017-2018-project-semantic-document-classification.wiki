@@ -56,6 +56,8 @@ Word Embedding is used for meaning semantic separation to make meaning from the 
 Word2Vec is a statistical method for efficiently learning an independent vein buried in a text corpus. Word2vec is a embedding method that enters words as an input. It produces vectors as output. In addition, the study includes the analysis of learned vectors and the investigation of vector maths on their presentations. Two different learning models have been introduced that can be used as part of the Word2Vec approach to learning word embedding.
 CBOW model: The CBOW model learns to predict and submit the present word based on its context.
 Skip-gram model: The continuous skip-gram model learns by predicting the words in the given language.
+
+[[https://www.google.com.tr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwignLmphP3XAhUEJpoKHVo6AKQQjRwIBw&url=https%3A%2F%2Fdeeplearning4j.org%2Fword2vec&psig=AOvVaw2r2IFS4gZASdETZbn7UNzk&ust=1512912479263274]]
  
 Both models focus on learning the words given in the context of local use, which is defined by a window of contexts of neighboring words. This window is a configurable parameter of the model.
 The most important benefit of the approach is that it allows high-quality word placements to be learned efficiently, allowing larger burieds to be learned in larger texts.
