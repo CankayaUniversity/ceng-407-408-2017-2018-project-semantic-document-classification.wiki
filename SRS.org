@@ -180,6 +180,21 @@ This function allows users to add documents. In this way, user can access all do
 1. User can select the Dataset.
 1. User can load the Document in Cluster.
 
+*** Use Case: Choose Classification Method
+*** Diagram:
+
+[[https://i.hizliresim.com/0G5gL8.png]]
+
+*Briefly Description:*
+When the user clicks on this button, two options will be available. The first option Semantic is Word Embedding. With these methods, they will be able to classify the documents they upload.
+
+*Inıtial Step-By-Step Description*
+
+1. User Click the button and then see the two options.
+1. If the user choose the Semantic option, documents cluster using Semantic method.
+1. If the user choose the Word embedding option, documents cluster using Word embedding method.
+1. The system cluster the added document.
+
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
 - The login information shall be confirmed within a second.
