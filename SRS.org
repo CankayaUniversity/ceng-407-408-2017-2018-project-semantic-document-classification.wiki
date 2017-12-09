@@ -78,15 +78,17 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 ** 2.2 User Characteristic
 *** 2.2.1. Participants
+- Participant must connect to Internet.
 
-Participant must connect tıo Internet.
-Participant must read and understand English language.
+- Participant must read and understand English language.
 *** 2.2.2. Admin
+- Admin must read and understand English language.
 
-Admin must read and understand English language.
-Admin must connect to Internet.
-Admin must know the system because he/she can change the information or do edit in the document.
-Admin must know the semantic document clustering method and word embedding method for classification. If the admin don't know these methods, he/she can't does the edit.
+- Admin must connect to Internet.
+
+- Admin must know the system because he/she can change the information or do edit in the document.
+
+- Admin must know the semantic document clustering method and word embedding method for classification. If the admin don't know these methods, he/she can't does the edit.
 * 3. Requirement Specification
 ** 3.1 External Interface Requirements
 *** 3.1.1 User Interface
