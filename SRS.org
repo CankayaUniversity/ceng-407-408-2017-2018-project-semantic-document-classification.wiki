@@ -124,7 +124,7 @@ There is no external communication interface requirement.
 
 In /Figure7/,There are two user entries in the semantic document clustering system. One of them is the user who logs in to the system, the other is the administrator who controls the system and the users. There are different options for users and admin.
 
-*Use Case:* Login and Exit
+*** Use Case: Login and Exit
 *** Diagram:
 [[https://i.hizliresim.com/1GAZV1.png]]
 
@@ -138,7 +138,7 @@ Describes the action that are admin and users who wish the use the system can pe
 1. Admin must Login using email and password.
 1. Admin and user can Exit from system.
 
-*Use Case:* Register
+*** Use Case: Register
 *** Diagram:
 [[https://i.hizliresim.com/ByBWb9.png]]
 
@@ -153,7 +153,7 @@ Contains operations that the user of the system can perform.
 1. The user click validation link.
 1. The user access to web system.
 
-*Use Case:* Search
+*** Use Case: Search
 *** Diagram:
 [[https://i.hizliresim.com/NOQ8BX.png]]
 
@@ -166,7 +166,7 @@ The user after selecting search buttoni user can searching by keywords. If the u
 1. After clicking on the button, the user will see all relevant document.
 1. The user sees the words he/she searched as highlighted in the document.
 
-*Use Case:* Add Document
+*** Use Case: Add Document
 *** Diagram:
 
 [[https://i.hizliresim.com/JOg81n.png]]
