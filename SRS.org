@@ -60,6 +60,8 @@ Users can view existing documents, add new documents, choose a method to classif
 | Participant | The user who interact with the documents classified by the semantic approach. |
 | Stakeholders  | Any person who has contribution in the project.  |
 | Web Site Environment  | The loaded documents, the results of the tested data, and the environment in which access to the classified data is provided.  |
+| Administrator | Admin can access the information of the users entering the system, access the uploaded file, add and delete files, edit the entered data. |
+
 
 *** 1.4 Overview of the Document
 The second part of the document describes functionalities of Semantic Document Classification project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification part. Requirement Specification part is written for software developers and details of the functionality of the project are described in technical terms.
