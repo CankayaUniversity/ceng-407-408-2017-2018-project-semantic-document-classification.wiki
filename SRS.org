@@ -82,21 +82,27 @@ The user interface will be worked on web application.
 
  [[https://i.hizliresim.com/Dy0azZ.png]]
 
-/Figure 1./ Homepage Interface
+/Figure 1. Homepage Interface/
 
  [[https://i.hizliresim.com/By53mD.png]]
 
-/Figure 2./ Click the Corpus Button
+/Figure 2. Click the Corpus Button/
  
  [[https://i.hizliresim.com/V31mJr.png]]
 
-/Figure 3./ Click the Dataset Button
+/Figure 3. Click the Dataset Button/
 
  [[https://i.hizliresim.com/V31d5j.png]]
 
+/Figure 4. Click the Cluster Button/
+
  [[https://i.hizliresim.com/o6Rvg7.png]]
 
+/Figure 5. Click the File Button in Cluster/
+
  [[https://i.hizliresim.com/1Gl5B5.png]]
+
+/Figure 6. Click the Add Button for Adding Document/
 
 
 *** 3.1.2 Hardware Interfaces
