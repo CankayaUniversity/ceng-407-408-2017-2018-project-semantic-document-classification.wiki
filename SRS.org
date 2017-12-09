@@ -125,10 +125,8 @@ There is no external communication interface requirement.
 In /Figure7/,There are two user entries in the semantic document clustering system. One of them is the user who logs in to the system, the other is the administrator who controls the system and the users. There are different options for users and admin.
 
 *Use Case:* Login and Exit
-
+*** Diagram:
 [[https://i.hizliresim.com/1GAZV1.png]]
-
-/Figure8.Login and Exit Diagram/
 
 *Briefly Description:*
 Describes the action that are admin and users who wish the use the system can performed(/Figure8/). It can use both admin and user Login and Exit function. In addition, the administrator can use the login function of the diagram as admin.
@@ -139,6 +137,48 @@ Describes the action that are admin and users who wish the use the system can pe
 1. User mst Login using email and password.
 1. Admin must Login using email and password.
 1. Admin and user can Exit from system.
+
+*Use Case:* Register
+*** Diagram:
+[[https://i.hizliresim.com/ByBWb9.png]]
+
+*Briefly Description:*
+Contains operations that the user of the system can perform.
+
+*Inıtial Step-By-Step Description*
+
+1. The user indicates the personal information like as name, surname, email, password, city, phone number.
+1. The user clicks request new account button.
+1. The system sends on email for validation to user.
+1. The user click validation link.
+1. The user access to web system.
+
+*Use Case:* Search
+*** Diagram:
+[[https://i.hizliresim.com/NOQ8BX.png]]
+
+*Briefly Description:*
+The user after selecting search buttoni user can searching by keywords. If the user click the search button, he/she can access all document that contains searched keyword.
+
+*Inıtial Step-By-Step Description*
+
+1. The user select the search button to search for words.
+1. After clicking on the button, the user will see all relevant document.
+1. The user sees the words he/she searched as highlighted in the document.
+
+*Use Case:* Add Document
+*** Diagram:
+
+[[https://i.hizliresim.com/JOg81n.png]]
+
+*Briefly Description:*
+This function allows users to add documents. In this way, user can access all documents that are not classified or want to be classified.
+
+*Inıtial Step-By-Step Description*
+
+1. The user click the Add Document button for do testing or training with the other document sets.
+1. User can select the Dataset.
+1. User can load the Document in Cluster.
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
