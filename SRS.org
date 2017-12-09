@@ -183,7 +183,7 @@ This function allows users to add documents. In this way, user can access all do
 *** Use Case: Choose Classification Method
 *** Diagram:
 
-[[https://i.hizliresim.com/0G5gL8.png]]
+[[https://i.hizliresim.com/ZOypvo.png]]
 
 *Briefly Description:*
 When the user clicks on this button, two options will be available. The first option Semantic is Word Embedding. With these methods, they will be able to classify the documents they upload.
