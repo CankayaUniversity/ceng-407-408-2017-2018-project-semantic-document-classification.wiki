@@ -122,7 +122,7 @@ There is no external communication interface requirement.
 
 /Figure7.Use case Diagram/ 
 
-Use Case: Login and Exit
+*Use Case:* Login and Exit
 
 [[https://i.hizliresim.com/1GAZV1.png]]
 
