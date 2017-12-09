@@ -57,8 +57,8 @@ Word2Vec is a statistical method for efficiently learning an independent vein bu
 CBOW model: The CBOW model learns to predict and submit the present word based on its context.
 Skip-gram model: The continuous skip-gram model learns by predicting the words in the given language.
 
-[[https://www.google.com.tr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwignLmphP3XAhUEJpoKHVo6AKQQjRwIBw&url=https%3A%2F%2Fdeeplearning4j.org%2Fword2vec&psig=AOvVaw2r2IFS4gZASdETZbn7UNzk&ust=1512912479263274]]
- 
+[[https://deeplearning4j.org/img/word2vec_diagrams.png]]
+
 Both models focus on learning the words given in the context of local use, which is defined by a window of contexts of neighboring words. This window is a configurable parameter of the model.
 The most important benefit of the approach is that it allows high-quality word placements to be learned efficiently, allowing larger burieds to be learned in larger texts.
 
