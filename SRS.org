@@ -129,7 +129,7 @@ In /Figure7/,There are two user entries in the semantic document clustering syst
 [[https://i.hizliresim.com/1GAZV1.png]]
 
 *Briefly Description:*
-Describes the action that are admin and users who wish the use the system can performed(/Figure8/). It can use both admin and user Login and Exit function. In addition, the administrator can use the login function of the diagram as admin.
+Describes the action that are admin and users who wish the use the system can performed. It can use both admin and user Login and Exit function. In addition, the administrator can use the login function of the diagram as admin.
 
 *Inıtial Step-By-Step Description*
 
