@@ -266,7 +266,7 @@ The system offers two options for the user. The first option is List Datasets an
 1. The user clicks the "List dataset and Cluster" button. 
 1. If user wants to add dataset, he can add whole folder to dataset part.
 1. If the user wants to see the clusters of the datasets, he can access the clusters after the Dataset button.
-1. If the user click the cluster button ,User can access the short file version but, if the user clicks on the file under the cluster, the user can see the entire document in the cluster.
+1. If the user click the cluster button, user can access the short file version but, if the user clicks on the file under the cluster, the user can see the entire document in the cluster.
  
 *** Use Case: Edit Documents
 *** Diagram:
