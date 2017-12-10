@@ -286,7 +286,7 @@ The admin here can do what they want to play on all the documents within the sit
 *** Use Case: Edit User Information
 *** Diagram:
 
-[[https://i.hizliresim.com/nJqpnM.png]]
+[[https://i.hizliresim.com/POjoqb.png]]
 
 *Briefly Description:*
 Here all users logged in on the site administrator documentation. How can I see which users have used the method.
