@@ -131,7 +131,8 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/V3Jzlj.png]]
+
+[[https://i.hizliresim.com/g91ddZ.png]]
 
 /Figure7.Use case Diagram/ 
 
@@ -192,6 +193,7 @@ This function allows users to add documents. In this way, user can access all do
 1. The user click the Add Document button for do testing or training with the other document sets.
 1. User can select the Dataset.
 1. User can load the Document in Cluster.
+1. User can upload the Dataset into the Datasets.
 
 *** Use Case: Choose Classification Method
 *** Diagram:
@@ -236,6 +238,20 @@ User classification do here how accurate tests whether.Success in all methods of
 1. When the user loads a new document, it compares it with other classifications and tests the success.
 1. If the user has not loaded a new document, it tests the classification success by comparing the classifications made on the site.
 
+*** Use Case: List Dataset and Cluster
+*** Diagram:
+
+https://i.hizliresim.com/7yG9Oa.png
+
+*Briefly Description:*
+
+
+
+*Inıtial Step-By-Step Description*
+
+1. 
+1. 
+1. 
 
 *** Use Case: Edit Documents
 *** Diagram:
