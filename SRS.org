@@ -222,7 +222,7 @@ As a result, the user has used the method of classification which made her succe
 *Inıtial Step-By-Step Description*
 
 1. User clicks "see succes score" button.
-1. Two methods to remove them to the user; and semantic embedding methods.
+1. Two methods to see them to the user; semantic  and semantic embedding methods.
 1. The classification made by the method in which the user selects see the percentage of success.
 
 *** Use Case: Do Test
@@ -270,7 +270,7 @@ Here all users logged in on the site administrator documentation. How can I see 
 
 *Inıtial Step-By-Step Description*
 
-1. Administrator clickk "user information" button.
+1. Administrator click "user information" button.
 1. The administrator can access the information of the users who use the website.
 1. The administor can see users which method with classifications they did.
 
