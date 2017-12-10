@@ -241,7 +241,7 @@ User classification do here how accurate tests whether.Success in all methods of
 *** Use Case: List Dataset and Cluster
 *** Diagram:
 
-https://i.hizliresim.com/7yG9Oa.png
+[[https://i.hizliresim.com/7yG9Oa.png]]
 
 *Briefly Description:*
 
