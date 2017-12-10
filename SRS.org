@@ -217,12 +217,10 @@ When the user clicks on this button, two options will be available. The first op
 *Briefly Description:*
 As a result, the user has used the method of classification which made her success will be able to see the percent.
 
-
-
 *Inıtial Step-By-Step Description*
 
 1. User clicks "see succes score" button.
-1. Two methods to see them to the user; semantic  and semantic embedding methods.
+1. Two methods to see them to the user; semantic and word embedding methods.
 1. The classification made by the method in which the user selects see the percentage of success.
 
 *** Use Case: Do Test
@@ -232,8 +230,6 @@ As a result, the user has used the method of classification which made her succe
 
 *Briefly Description:*
 User classification do here how accurate tests whether.Success in all methods of classification sees the percentages.
-
-
 
 *Inıtial Step-By-Step Description*
 
@@ -254,9 +250,9 @@ The admin here can do what they want to play on all the documents within the sit
 
 *Inıtial Step-By-Step Description*
 
-1. Administrator clicks "edit documan" button.
-1. Managers can view the documents on the site and you can add new documents.
-1. The administrator can delete documents in the website.
+1. Admin clicks "edit document" button.
+1. Admin can view the documents on the site and you can add new documents.
+1. The admin can delete documents in the website.
 
 *** Use Case: User Information
 *** Diagram:
@@ -266,13 +262,12 @@ The admin here can do what they want to play on all the documents within the sit
 *Briefly Description:*
 Here all users logged in on the site administrator documentation. How can I see which users have used the method.
 
-
-
 *Inıtial Step-By-Step Description*
 
-1. Administrator click "user information" button.
-1. The administrator can access the information of the users who use the website.
-1. The administor can see users which method with classifications they did.
+1. Admin click "user information" button.
+1. The admin can access the information of the users who use the website.
+1. The admin can see users which method with classifications they did.
+1. If the user enters incorrect information, the user can reach the admin by mail. the admin can make changes to the user information.
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
