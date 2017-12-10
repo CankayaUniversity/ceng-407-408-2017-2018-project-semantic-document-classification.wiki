@@ -253,7 +253,7 @@ The admin here can do what they want to play on all the documents within the sit
 1. Admin can view the documents on the site and you can add new documents.
 1. The admin can delete documents in the website.
 
-*** Use Case: User Information
+*** Use Case: Edit User Information
 *** Diagram:
 
 [[https://i.hizliresim.com/nJqpnM.png]]
@@ -263,10 +263,10 @@ Here all users logged in on the site administrator documentation. How can I see 
 
 *Inıtial Step-By-Step Description*
 
-1. Admin click "user information" button.
+1. Admin click "Edit user information" button.
 1. The admin can access the information of the users who use the website.
 1. The admin can see users which method with classifications they did.
-1. If the user enters incorrect information, the user can reach the admin by mail. the admin can make changes to the user information.
+1. If the user enters incorrect information, the user can reach the admin by mail. The admin can make changes to the user information.
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
