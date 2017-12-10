@@ -257,13 +257,13 @@ User classification do here how accurate tests whether.Success in all methods of
 
 *Briefly Description:*
 
-
+The system offers two options for the user. The first option is List Datasets and the other option is List Clusters. If the user chooses which one to follow, the system follows step by step and reaches the relevant part.
 
 *Inıtial Step-By-Step Description*
 
-1. 
-1. 
-1. 
+1. The user clicks the "List dataset and Cluster" button. 
+1. If user wants to add dataset, he can add whole folder to dataset part.
+1. If the user wants to see the clusters of the datasets, he can access the clusters after the Dataset button.
 
 *** Use Case: Edit Documents
 *** Diagram:
