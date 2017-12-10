@@ -214,60 +214,61 @@ When the user clicks on this button, two options will be available. The first op
 
 [[https://i.hizliresim.com/XEzNg6.png]]
 
-*Briefly Description:*
+*Briefly Description:*As a result, the user has used the method of classification which made her success will be able to see the percent.
 
 
 
 *Inıtial Step-By-Step Description*
 
-1. 
-1. 
-1. 
+1. If the user clicks on the button "see succes score"
+1. The user selects which method to classify with document
+1. The user selects the method of classification made with success rate is displayed
 
 *** Use Case: Do Test
 *** Diagram:
 
 [[https://i.hizliresim.com/9DBA13.png]]
 
-*Briefly Description:*
+*Briefly Description:*User classification do here how accurate tests whether.Success in all methods of classification sees the percentages.
 
 
 
 *Inıtial Step-By-Step Description*
 
-1. 
-1. 
-1. 
+1. When the user clicks the test button do.
+1. If the user installs the new documents using the methods which had been made more accurate with the classification tests.
+1. If the user installs the new documents using the methods which had been made more accurate with the classification tests
+1.The test results will be displayed.
 
 *** Use Case: Edit Documents
 *** Diagram:
 
 [[https://i.hizliresim.com/QpdNmZ.png]]
 
-*Briefly Description:*
+*Briefly Description:*:The admin here can do what they want to play on all the documents within the site deletes adds new documents it wants.
 
 
 
 *Inıtial Step-By-Step Description*
 
-1. 
-1. 
-1. 
+1. Administrator clicks the button edit documan.
+1. Displays and may add new documents to documents.
+1. You can delete images and documents of documents.
 
 *** Use Case: User Information
 *** Diagram:
 
 [[https://i.hizliresim.com/nJqpnM.png]]
 
-*Briefly Description:*
+*Briefly Description:*Here all users logged in on the site administrator documentation. How can I see which users have used the method.
 
 
 
 *Inıtial Step-By-Step Description*
 
-1. 
-1. 
-1. 
+1. Administrator user information when you click on the button.
+1. An introduction to the site reaches users information.
+1. Users can see which method with classifications they did.
 
 ** 3.3 Non-Functional Requirements
 *** 3.3.1 Performance 
