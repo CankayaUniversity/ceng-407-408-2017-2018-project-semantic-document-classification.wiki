@@ -82,6 +82,8 @@ The second part of the document describes functionalities of Semantic Document C
 
 * 2. Overall Description
 ** 2.1 Product Perspective
+The purpose of a semantic document classification is to logically categorize web documents containing a common semantic classification into a single semantic document classification. There are classifications for documents to be installed on the system. In this system, the user has options such as uploading documents to the system, searching, choosing the classification method, seeing the success rates of the classification methods, and testing. Participant choose the one method in the methods for clustering document. These methods semantic clustering or word embedding.
+
 *** 2.1.1 Development Methodology
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Thanks to the Agile method, project productivity, ability of the project to adapt to the variables in a fast way, project quality, excessive interaction among the team members and the delivery speed of the project increases. At the first appearance Scrum is an administrative model which has simple rules. It is applied for software projects which are open to changes and in which the requirements are not clearly specified.
 
