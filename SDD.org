@@ -104,7 +104,14 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 minutes. Project process are divided into sprints and these sprints has to be at fixed length. Scrum demonstrates the progress of the project in a clear and continuous way. At the end of each sprint some part of the project is completed and delivered to the client. The most significant advantage is the short sprints and dealing with the changes thanks to the feedbacks in an efficient way.Because of these, Scrum is going to be suitable for our project.
 
-*** 2.2.1	Class Diagram
+*** 2.2.1	Class Diagram(Sequence UML Diagram)
+*Login Web Application*
+
+[[https://i.hizliresim.com/8NVNM1.png]]
+
+/Figure x. Login to Web App. Interface for Admin and Participant/
+
+In figure x. , Admin and User Enter Information in Login Page, then the system sends this information to database system. If the information mathes in databae system, User can login to web page succesfully.
 
 ** 2.2	Architecture Design of Web Application of Semantic Document Classification
 
