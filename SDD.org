@@ -123,7 +123,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 2. The system Administrator or participant clicks on the "Login" button.
 3. Confirmation of email and password between system and database is done.
 4. If Login operation is authenticate, the administrator who logs in to the system will be directed to the admin page. 
-4. 1. The participant who enters the system is directed to the participant page.
+ * 4. 1. The participant who enters the system is directed to the participant page.
 5. If not verified, the system will give an error message.
 6. The system redirect to main page.
 
