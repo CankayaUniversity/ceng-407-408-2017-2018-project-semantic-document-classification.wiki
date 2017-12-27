@@ -111,7 +111,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 /Figure 1. Login to Web App. Interface for Admin and Participant/
 
-In figure 1. , Admin and User Enter Information in Login Page, then the system sends this information to database system. If the information mathes in databae system, User can login to web page succesfully.
+In figure 1, Admin and User Enter Information in Login Page, then the system sends this information to database system. If the information mathes in databae system, User can login to web page succesfully.
 
 *Register Web Application*
 
@@ -119,9 +119,23 @@ In figure 1. , Admin and User Enter Information in Login Page, then the system s
 
 /Figure 2. Register to Web App. Interface/
 
-As Figure 2. User enters the personal information like as name, surname, e-mail, password, phone.. etc.
+As Figure 2, User enters the personal information like as name, surname, e-mail, password, phone.. etc.
 
+*Add Dataset to Web Application*
 
+[[https://i.hizliresim.com/MaOa87.png]]
+
+/Figure 3. Add Dataset to Web App. Interface/
+
+As Figure 3, The user enters the URL of the new dataset in the allocated space and clicks the add button. The system automatically creates new Dataset and insert it into the database.
+
+*List Dataset to Web Application*
+
+[[https://i.hizliresim.com/o6b6ao.png]]
+
+/Figure 4. List Dataset to Web App. Interface/
+
+As Figure 4, The user click the "List Dataset" button and datasets are showed by the system.
 
 ** 2.2	Architecture Design of Web Application of Semantic Document Classification
 
