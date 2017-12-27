@@ -148,7 +148,7 @@ As Figure 2. User enters the personal information like as name, surname, e-mail,
 
 *Post Conditions:* None
 
-* Priority: Medium
+*Priority:* Medium
 
 *** 2. 2. 2	Register  Page
 
