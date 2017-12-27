@@ -1,3 +1,14 @@
+#+BEGIN_QUOTE 
+  
+     Semantic Document Classification
+
+#+END_QUOTE 
+ #+BEGIN_EXAMPLE
+    Nihan GÜMÜŞ   - 201311023
+    Merve UĞUR    - 201211051
+    Mustafa GÜNGÖR- 201211026
+#+END_EXAMPLE
+
 * 1.	INTRODUCTION
 ** 1.1	Purpose
 
