@@ -109,9 +109,19 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 [[https://i.hizliresim.com/8NVNM1.png]]
 
-/Figure x. Login to Web App. Interface for Admin and Participant/
+/Figure 1. Login to Web App. Interface for Admin and Participant/
 
-In figure x. , Admin and User Enter Information in Login Page, then the system sends this information to database system. If the information mathes in databae system, User can login to web page succesfully.
+In figure 1. , Admin and User Enter Information in Login Page, then the system sends this information to database system. If the information mathes in databae system, User can login to web page succesfully.
+
+*Register Web Application*
+
+[[https://i.hizliresim.com/lbMbqB.png]]
+
+/Figure 2. Register to Web App. Interface/
+
+As Figure 2. User enters the personal information like as name, surname, e-mail, password, phone.. etc.
+
+
 
 ** 2.2	Architecture Design of Web Application of Semantic Document Classification
 
