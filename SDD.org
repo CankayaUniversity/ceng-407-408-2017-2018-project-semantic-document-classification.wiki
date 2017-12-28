@@ -36,6 +36,8 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#223-main-page][2.2.3 Main Page]]
 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23-activity-diagram][2.3 Activity Diagram]]
+
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3-use-case-realization][3. Use Case Realization]]*
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#31-briefly-description-of-figurex][3.1 Briefly Description of Figurex]]
@@ -236,7 +238,7 @@ As Figure 4, The user click the "List Dataset" button and datasets are showed by
 
 *Priority:* High
 
-**2.3 Activity Diagram
+** 2.3 Activity Diagram
 
 [[https://i.hizliresim.com/POy79O.png]]
 /Figurex. Activity Diagram For Semantic Document Classification/
