@@ -139,6 +139,14 @@ As Figure 3, The user enters the URL of the new dataset in the allocated space a
 
 As Figure 4, The user click the "List Dataset" button and datasets are showed by the system.
 
+*Remove Dataset to Web Application*
+
+[[https://i.hizliresim.com/YOY81D.png]]
+
+/Figure 5. Remove Daaset to web App. Interface/
+
+As Figure 5, The user select Dataset and then click the "Remove Dataset" button and dataset is removed by system.
+
 ** 2.2	Architecture Design of Web Application of Semantic Document Classification
 
 *** 2. 2. 1 Login Page
