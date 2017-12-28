@@ -262,3 +262,22 @@ Components of the Semantic Document Classification Project are shown in the Figu
 
 [[https://i.hizliresim.com/V3kMjB.png]]
 /Figure x. Login Page/
+
+ [[https://i.hizliresim.com/By53mD.png]]
+/Figure.x Click the Corpus Button/
+
+ [[https://i.hizliresim.com/V31mJr.png]]
+
+/Figure x. Click the Dataset Button/
+
+ [[https://i.hizliresim.com/V31d5j.png]]
+
+/Figure x. Click the Cluster Button/
+
+ [[https://i.hizliresim.com/o6Rvg7.png]]
+
+/Figure x. Click the File Button in Cluster/
+
+ [[https://i.hizliresim.com/1Gl5B5.png]]
+
+/Figure x. Click the Add Button for Loading Document/
