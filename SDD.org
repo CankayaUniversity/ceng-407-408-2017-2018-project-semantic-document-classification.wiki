@@ -98,7 +98,7 @@ Section 4 is related to Interface Design. In this section, we have shown the use
 We are a group of students in computer engineering department who are interested in Semantic Web. Now, the data become "big data". The big data learning and the data reasoning are very important for the future success of the Internet of Things (IoT). As a group, we researched Semantic web for a better understanding the most recent protocols, languages, technologies and tools that are used to build the Semantic Web. Also We have reviewed "big data" studies. We aimed to combine the Semantic Web technologies in this project. We have chosen the python language that interpreted, object-oriented, high-level programming language with dynamic semantics to develop our project. For including Semantic Web technologies, we have acquired and we have read documents for how to design Semantic Document Clustering.
 * 2. ARCHITECTURE DESIGN
 
-** 2.2	Semantic Document Approach
+** 2.1	Semantic Document Approach
 
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Thanks to the Agile method, project productivity, ability of the project to adapt to the variables in a fast way, project quality, excessive interaction among the team members and the delivery speed of the project increases. At the first appearance Scrum is an administrative model which has simple rules. It is applied for software projects which are open to changes and in which the requirements are not clearly specified.
 
@@ -235,6 +235,11 @@ As Figure 4, The user click the "List Dataset" button and datasets are showed by
       Changes made by user will be saved within related table.
 
 *Priority:* High
+
+**2.3 Activity Diagram
+
+[[https://i.hizliresim.com/POy79O.png]]
+/Figurex. Activity Diagram For Semantic Document Classification/
 
 * 3. USE CASE REALIZATIONS
 
