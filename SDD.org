@@ -28,6 +28,10 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#211-class-diagram][2.1.1 Class Diagram]]
 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#212-database-diagram][2.1.2 Database Diagram]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#213-sequences-diagram][2.1.3 Sequence Diagram]]
+
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#22-architecture-design-of-web-application-of-semantic-document-classification][ 2.2 Architecture Design of Web Application of Semantic Document Classification]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#221-login-page][2.2.1 Login Page]]
@@ -106,11 +110,15 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 minutes. Project process are divided into sprints and these sprints has to be at fixed length. Scrum demonstrates the progress of the project in a clear and continuous way. At the end of each sprint some part of the project is completed and delivered to the client. The most significant advantage is the short sprints and dealing with the changes thanks to the feedbacks in an efficient way.Because of these, Scrum is going to be suitable for our project.
 
-*** 2.2.1	Class Diagram
+*** 2.1.1	Class Diagram
 
 [[https://i.hizliresim.com/QpDX1j.png]]
 
-(Sequence UML Diagram)
+*** 2.1.2   Database Diagram
+
+[[https://i.hizliresim.com/vJkmRp.png]]
+
+*** 2.1.3 Sequence Diagram
 
 *Login Web Application*
 
