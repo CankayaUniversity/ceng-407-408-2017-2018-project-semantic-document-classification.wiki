@@ -248,7 +248,7 @@ As Figure 5, The user select Dataset and then click the "Remove Dataset" button 
 
 ** 2.3 Activity Diagram
 
-[[https://i.hizliresim.com/POy79O.png]]
+[[https://i.hizliresim.com/lbMVqr.png]]
 /Figurex. Activity Diagram For Semantic Document Classification/
 
 * 3. USE CASE REALIZATIONS
