@@ -116,7 +116,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 /Figure 1. Class Diagram of Semantic Document Classification System/
 
-As figure 1, represents the static structure of the system. This diagram shows the structure of the system; expresses the classes in the system, the qualities of the classes and the relations between the classes. There are two users in this section. the first is the user, the other is the administrator. view user datasets, list datasets, search, add dataset, login, register and logout. Admin can edit users' data, edit datasets, login and logout.
+As figure 1, represents the static structure of the system. This diagram shows the structure of the system; expresses the classes in the system, the qualities of the classes and the relations between the classes. There are two users in this section. the first is the user, the other is the administrator. view user datasets, list datasets, search, add dataset, login, register and logout. Admin can edit users' data, edit datasets, login and logout. Tables contain functions. Some of these functions allow us to access the table data. Some of them make calculations within themselves and we see the result.
 
 *** 2.1.2   Database Diagram
 
