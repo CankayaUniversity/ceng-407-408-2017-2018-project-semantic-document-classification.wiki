@@ -146,7 +146,7 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-[[https://i.hizliresim.com/g91ddZ.png]]
+[[https://i.hizliresim.com/8NqL9V.png]]
 
 /Figure7.Use case Diagram/ 
 
@@ -194,17 +194,17 @@ The user after selecting search buttoni user can searching by keywords. If the u
 1. After clicking on the button, the user will see all relevant document.
 1. The user sees the words he/she searched as highlighted in the document.
 
-*** Use Case: Add Document
+*** Use Case: Add Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/JOg81n.png]]
+[[https://i.hizliresim.com/d7QM6Q.png]]
 
 *Briefly Description:*
-This function allows users to add documents. In this way, user can access all documents that are not classified or want to be classified.
+This function allows users to add dataset. In this way, user can access all datasets that are not classified or want to be classified.
 
 *Inıtial Step-By-Step Description*
 
-1. The user click the Add Document button for do testing or training with the other document sets.
+1. The user click the Add Dataset button for do testing or training with the other datasets.
 1. User can select the Dataset.
 1. User can load the Document in Cluster.
 1. User can upload the Dataset into the Datasets.
@@ -252,37 +252,52 @@ User classification do here how accurate tests whether.Success in all methods of
 1. When the user loads a new document, it compares it with other classifications and tests the success.
 1. If the user has not loaded a new document, it tests the classification success by comparing the classifications made on the site.
 
-*** Use Case: List Dataset and Cluster
+*** Use Case: List Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/7yG9Oa.png]]
+[[https://i.hizliresim.com/nJzy0M.png]]
 
 *Briefly Description:*
 
-The system offers two options for the user. The first option is List Datasets and the other option is List Clusters. If the user chooses which one to follow, the system follows step by step and reaches the relevant part.
+The system offers one options for the user. This option is List Datasets. If the user chooses which one to follow, the system follows step by step and reaches the relevant part.
 
 *Inıtial Step-By-Step Description*
 
-1. The user clicks the "List dataset and Cluster" button. 
+1. The user clicks the "List Dataset" button. 
 1. If user wants to add dataset, he can add whole folder to dataset part.
 1. If the user wants to see the clusters of the datasets, he can access the clusters after the Dataset button.
 1. If the user click the cluster button, user can access the short file version but, if the user clicks on the file under the cluster, the user can see the entire document in the cluster.
- 
-*** Use Case: Edit Documents
+
+*** Use Case: Remove Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/QpdNmZ.png]]
+[[https://i.hizliresim.com/ROmpY6.png]]
+
+*Briefly Description:*
+
+The system offers one options for the user. This option is Remove Datasets. If the user chooses which one to follow, the system follows step by step and reaches the relevant part.
+
+*Inıtial Step-By-Step Description*
+
+1. The user clicks the "Remove Dataset" button. 
+1. If user, who added dataset, wants to remove dataset,  user remove only own added folder from dataset.
+1. When the user lists the datasets, they will no longer see the old datasets.
+
+ 
+*** Use Case: Edit Datasets
+*** Diagram:
+
+[[https://i.hizliresim.com/mJON5R.png]]
 
 *Briefly Description:*:
 The admin here can do what they want to play on all the documents within the site deletes adds new documents it wants.
 
 
-
 *Inıtial Step-By-Step Description*
 
-1. Admin clicks "edit document" button.
-1. Admin can view the documents on the site and you can add new documents.
-1. The admin can delete documents in the website.
+1. Admin clicks "Edit Dataset" button.
+1. Admin can view the documents in dataset on the site and you can add new dataset.
+1. The admin can delete all dataset in the website.
 
 *** Use Case: Edit User Information
 *** Diagram:
