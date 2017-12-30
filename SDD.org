@@ -162,9 +162,17 @@ As Figure 6, The user click the "List Dataset" button and datasets are showed by
 
 [[https://i.hizliresim.com/YOY81D.png]]
 
-/Figure 7. Remove Daaset to web App. Interface/
+/Figure 7. Remove Dataset to web App. Interface/
 
 As Figure 7, The user select Dataset and then click the "Remove Dataset" button and dataset is removed by system.
+
+*Search Word From Documents to Web Application*
+
+[[https://i.hizliresim.com/6yg80k.png]]
+
+/Figure 8. Search Word from Documents to Web App. Interface/
+
+As Figure 8, The user who want to search ,enters word. System searchs  in Database for entered word. Documents match and  system shows the page these releated documents.
 
 ** 2.2	Architecture Design of Web Application of Semantic Document Classification
 
@@ -268,15 +276,15 @@ As Figure 7, The user select Dataset and then click the "Remove Dataset" button 
 ** 2.3 Activity Diagram
 
 [[https://i.hizliresim.com/lbMVqr.png]]
-/Figure 8. Activity Diagram For Semantic Document Classification/
+/Figure 9. Activity Diagram For Semantic Document Classification/
 
-As figure 8, the program works as follows. the user logs in to the system. He/she clicks on the Corpus Button and sees the dataset. User clicks the "List Dataset" button and select dataset. Then the user chooses which method he wants to classify. These methods are semantic or Word embedding. The system cluster the datasets according to the method selected by the user. Then the user wants to see these datasets. Finally, user can view the Dataset.
+As figure 9, the program works as follows. the user logs in to the system. He/she clicks on the Corpus Button and sees the dataset. User clicks the "List Dataset" button and select dataset. Then the user chooses which method he wants to classify. These methods are semantic or Word embedding. The system cluster the datasets according to the method selected by the user. Then the user wants to see these datasets. Finally, user can view the Dataset.
 
 * 3. USE CASE REALIZATIONS
 
 [[https://i.hizliresim.com/ROWPrG.png]]
 
-/Figure 9. Semantic Document Classification Block Diagram/
+/Figure 10. Semantic Document Classification Block Diagram/
 
 ** 3. 1 Brief Description of Figure x
 
@@ -291,29 +299,33 @@ Components of the Semantic Document Classification Project are shown in the Figu
 * 4. INTERFACE DESIGN
 ** 4.1 User Interface Model 
 [[https://i.hizliresim.com/XEaXg7.png]]
-/Figure 10. Home Page/
+
+/Figure 11. Home Page/
 
 [[https://i.hizliresim.com/pGdW3a.png]]
-/Figure 11. Register Page/
+
+/Figure 12. Register Page/
 
 [[https://i.hizliresim.com/V3kMjB.png]]
-/Figure 12. Login Page/
+
+/Figure 13. Login Page/
 
  [[https://i.hizliresim.com/By53mD.png]]
-/Figure 13. Click the Corpus Button/
+
+/Figure 14. Click the Corpus Button/
 
  [[https://i.hizliresim.com/V31mJr.png]]
 
-/Figure 14. Click the Dataset Button/
+/Figure 15. Click the Dataset Button/
 
  [[https://i.hizliresim.com/V31d5j.png]]
 
-/Figure 15. Click the Cluster Button/
+/Figure 16. Click the Cluster Button/
 
  [[https://i.hizliresim.com/o6Rvg7.png]]
 
-/Figure 16. Click the File Button in Cluster/
+/Figure 17. Click the File Button in Cluster/
 
  [[https://i.hizliresim.com/1Gl5B5.png]]
 
-/Figure 17. Click the Add Button for Loading Document/
+/Figure 18. Click the Add Button for Loading Document/
