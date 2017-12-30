@@ -258,7 +258,7 @@ As Figure 8, The user who want to search ,enters word. System searchs  in Databa
 5. The user click to the “Remove Dataset” button.
   *  5. 1 User want to remove the attached dataset. Select the dataset.
   *  5. 2 User click the remove buton.
-  *  5. 3 Dataseti  removed   by the system.
+  *  5. 3 Dataset removed  by the system.
 6. User click the “Cluster Dataset” button.
   * 6. 1 The user can see the success percentages of clustering methods for all datasets loaded or installed. User can choose method.                       
   *  6. 2 The user selects the dataset.
