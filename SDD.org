@@ -112,7 +112,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 *** 2.1.1	Class Diagram
 
-[[https://i.hizliresim.com/QpDX1j.png]]
+[[https://i.hizliresim.com/LOkGE0.png]]
 
 /Figure 1. Class Diagram of Semantic Document Classification System/
 
