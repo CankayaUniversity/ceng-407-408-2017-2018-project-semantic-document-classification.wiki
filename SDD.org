@@ -286,6 +286,7 @@ As Figure 9, The admin can edit all Dataset Information. Admin can Edit Dataset,
 ** 2.3 Activity Diagram
 
 [[https://i.hizliresim.com/lbMVqr.png]]
+
 /Figure 10. Activity Diagram For Semantic Document Classification/
 
 As figure 10, the program works as follows. the user logs in to the system. He/she clicks on the Corpus Button and sees the dataset. User clicks the "List Dataset" button and select dataset. Then the user chooses which method he wants to classify. These methods are semantic or Word embedding. The system cluster the datasets according to the method selected by the user. Then the user wants to see these datasets. Finally, user can view the Dataset.
