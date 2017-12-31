@@ -136,7 +136,7 @@ The remaining chapters and their contents are listed below.
 
 Section 1 included Describe the Project.
 
-Section 2 is the Architectural Design which describes the project development phase. Also it contains class diagram of the system and architecture design of the web application which describes actors, exceptions, basic sequences, priorities, pre-conditions and post conditions.
+Section 2 is the Architectural Design which describes the project development phase. Also it contains class diagram and database diagram of the system and architecture design of the web application which describes actors, exceptions, basic sequences, priorities, pre-conditions and post conditions.
 
 Section 3 is Use Case Realization. In this section, a block diagram of the system, which is designed according to use cases in SRS document, is displayed and explained.
 
