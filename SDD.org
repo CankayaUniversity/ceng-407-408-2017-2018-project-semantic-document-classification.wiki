@@ -355,7 +355,11 @@ Components of the Semantic Document Classification Project are shown in the Figu
 
 *** 3. 1. 1 User Panel Design
 
+In student panel, user be able to interact with system. System has own user main page and it contains four sub-system; List Dataset, Add Dataset, Remove Dataset, Search Word. The user enters the word he / she wants to search and the system searches for words in all documents. Finally, the system brings the documents it finds to the screen. User may want to see datasets. To do this, click the List Dataset button. The system automatically brings up the information of all documents and documents. The user sees all the documents uploaded on the system and the success of the previous classification methods. User can add Dataset, If the user clicks Add Dataset button. User who want to add document selects the document set from the computer and loads dataset into the system. It can categorize the dataset it loads. If the user clicks Choose Classification Method, there are two options. first semantic second word embedding. the user can classify the documents into the system by selecting the desired method. Datasets are loaded by system. the user, who added the dataset, can delete the added dataset , if user clicks the Remove Dataset button. The system displays the datasets added by the user himself. user makes selection and deletes. The system deletes all information from the deleted dataset from the system.
+
 *** 3. 1. 2 Admin Panel Design
+
+
 
 * 4. INTERFACE DESIGN
 ** 4.1 User Interface Model 
