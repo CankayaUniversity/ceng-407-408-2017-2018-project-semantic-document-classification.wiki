@@ -56,6 +56,49 @@
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5-references][5. References]]*
 
+*List of Figures*
+
+*Figure 1.* Class Diagram of Semantic Document Classification System
+
+*Figure 2.* Database Diagram of Semantic Document Classification System
+
+*Figure 3.* Login to Web App. Interface for Admin and Participant
+
+*Figure 4.* Register to Web App. Interface
+
+*Figure 5.* Add Dataset to Web App. Interface
+
+*Figure 6.* List Dataset to Web App. Interface
+
+*Figure 7.* Remove Dataset to web App. Interface
+
+*Figure 8.* Search Word from Documents to Web App. Interface
+
+*Figure 9.* Edit Dataset to Web App. Interface
+
+*Figure 10.* Edit User Information to Web App. Interface
+
+*Figure 11.* Activity Diagram For Semantic Document Classification
+
+*Figure 12.* Semantic Document Classification Block Diagram
+
+*Figure 13.* Home Page
+
+*Figure 14.* Register Page
+
+*Figure 15.* Login Page
+
+*Figure 16.* Click the Corpus Button
+
+*Figure 17.* Click the Dataset Button
+
+*Figure 18.* Click the Cluster Button
+
+*Figure 19.* Click the File Button in Cluster
+
+*Figure 20.* Click the Add Button for Loading Document
+
+
 
 * 1.	INTRODUCTION
 ** 1.1	Purpose
