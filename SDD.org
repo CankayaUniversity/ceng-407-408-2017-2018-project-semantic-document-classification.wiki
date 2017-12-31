@@ -359,7 +359,7 @@ In student panel, user be able to interact with system. System has own user main
 
 *** 3. 1. 2 Admin Panel Design
 
-
+In admin panel, user be able to interact with system. System has own admin main page and it contains two sub-system; Edit Datasets, Edit User Information.The administrator can check and see everything that has been added, deleted, changed, added to the system. The administrator can delete the dataset information by clicking the Edit Dataset button. It displays all the information of the datasets on the screen. change the location of the selected dataset and save it. The system saves changes. If the admin wants to delete the dataset, Admin makes false the Dataset's IsActive  and closes the Dataset's access to the user. If the user wants their information to change, mail to admin. The requested information is opened on the admin page and the admin can easily update the information.
 
 * 4. INTERFACE DESIGN
 ** 4.1 User Interface Model 
