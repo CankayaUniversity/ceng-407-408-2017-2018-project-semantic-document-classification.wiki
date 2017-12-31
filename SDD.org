@@ -345,7 +345,7 @@ As figure 11, the program works as follows. the user logs in to the system. He/s
 
 * 3. USE CASE REALIZATIONS
 
-[[https://i.hizliresim.com/ROWPrG.png]]
+[[https://i.hizliresim.com/2ELlBj.png]]
 
 /Figure 12. Semantic Document Classification Block Diagram/
 
@@ -355,9 +355,9 @@ Components of the Semantic Document Classification Project are shown in the Figu
 
 *** 3. 1. 1 GUI Design
 
-*** 3. 1. 2 User System Design
+*** 3. 1. 2 User Panel Design
 
-*** 3. 1. 3 Administrator System Design
+*** 3. 1. 3 Admin Panel Design
 
 * 4. INTERFACE DESIGN
 ** 4.1 User Interface Model 
