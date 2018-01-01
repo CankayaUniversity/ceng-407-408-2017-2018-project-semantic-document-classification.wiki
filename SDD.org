@@ -54,7 +54,7 @@
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#4-interface-design][4. Interface Design]]*
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#41-user-interface-model][4.1 User Interface Model]]*
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#41-user-interface-model][4.1 User Interface Model]]
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5-references][5. References]]*
 
