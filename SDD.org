@@ -36,25 +36,25 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#2-2-1-login-page][2.2.1 Login Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#222register-page][2.2.2 Register Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#222-register-page][2.2.2 Register Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#223main-page][2.2.3 Main Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#223-main-page][2.2.3 Main Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23activity-diagram][2.3 Activity Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23-activity-diagram][2.3 Activity Diagram]]
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3use-case-realizations][3. Use Case Realizations]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#3-use-case-realizations][3. Use Case Realizations]]*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#31brief-description-of-figure-12][3.1 Briefly Description of Figure 12]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#31-brief-description-of-figure-12][3.1 Briefly Description of Figure 12]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#311user-panel-design][3.1.1 User Panel Design]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#311-user-panel-design][3.1.1 User Panel Design]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#312admin-panel-design][3.1.2 Admin Panel Design]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#312-admin-panel-design][3.1.2 Admin Panel Design]]
 
 
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#4interface-design][4. Interface Design]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#4-interface-design][4. Interface Design]]*
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5references][5. References]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5-references][5. References]]*
 
 *List of Figures*
 
