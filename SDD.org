@@ -42,7 +42,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23-activity-diagram][2.3 Activity Diagram]]
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3-use-case-realization][3. Use Case Realization]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3-use-case-realizations][3. Use Case Realizations]]*
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#3-1-brief-description-of-figure-12][3.1 Briefly Description of Figure 12]]
 
