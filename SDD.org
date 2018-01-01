@@ -12,49 +12,49 @@
 *** Table Of Content
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#1introduction][1. Introduction]]*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#11-purpose][1.1 Purpose]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#11purpose][1.1 Purpose]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#12-scope-of-project][1.2 Scope of Project]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#12scope-of-project][1.2 Scope of Project]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#13-glosarry][1.3 Glossary]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#13glosarry][1.3 Glossary]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#14-overview-of-the-document][1.4 Overview of the Document]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#14overview-of-the-document][1.4 Overview of the Document]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#15-motivation][1.5 Motivation]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#15motivation][1.5 Motivation]]
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#2-architecture-design][2. Architecture Design]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#2architecture-design][2. Architecture Design]]*
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#21semantic-document-approach][2.1 Semantic Document Approach]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#211-class-diagram][2.1.1 Class Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#211class-diagram][2.1.1 Class Diagram]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#212-database-diagram][2.1.2 Database Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#212database-diagram][2.1.2 Database Diagram]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#213-sequences-diagram][2.1.3 Sequence Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#213sequences-diagram][2.1.3 Sequence Diagram]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#22-architecture-design-of-web-application-of-semantic-document-classification][ 2.2 Architecture Design of Web Application of Semantic Document Classification]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#22architecture-design-of-web-application-of-semantic-document-classification][ 2.2 Architecture Design of Web Application of Semantic Document Classification]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#221-login-page][2.2.1 Login Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#221login-page][2.2.1 Login Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#222-register-page][2.2.2 Register Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#222register-page][2.2.2 Register Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#223-main-page][2.2.3 Main Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#223main-page][2.2.3 Main Page]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23-activity-diagram][2.3 Activity Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#23activity-diagram][2.3 Activity Diagram]]
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3-use-case-realizations][3. Use Case Realizations]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3use-case-realizations][3. Use Case Realizations]]*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#3-1-brief-description-of-figure-12][3.1 Briefly Description of Figure 12]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#31brief-description-of-figure-12][3.1 Briefly Description of Figure 12]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#311-user-panel-design][3.1.1 User Panel Design]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#311user-panel-design][3.1.1 User Panel Design]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#312-admin-panel-design][3.1.2 Admin Panel Design]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#312admin-panel-design][3.1.2 Admin Panel Design]]
 
 
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#4-interface-design][4. Interface Design]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#4interface-design][4. Interface Design]]*
 
-*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5-references][5. References]]*
+*[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#5references][5. References]]*
 
 *List of Figures*
 
