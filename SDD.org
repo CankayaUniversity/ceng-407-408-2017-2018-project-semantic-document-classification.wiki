@@ -157,7 +157,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 *** 2.1.1	Class Diagram
 
-[[https://i.hizliresim.com/LOkGAV.png]]
+[[https://i.hizliresim.com/jQEYDW.png]]
 
 /Figure 1. Class Diagram of Semantic Document Classification System/
 
@@ -165,7 +165,7 @@ As figure 1, represents the static structure of the system. This diagram shows t
 
 *** 2.1.2   Database Diagram
 
-[[https://i.hizliresim.com/4G79zY.png]]
+[[https://i.hizliresim.com/o6LzWR.png]]
 
 /Figure 2. Database Diagram of Semantic Document Classification System/
 
