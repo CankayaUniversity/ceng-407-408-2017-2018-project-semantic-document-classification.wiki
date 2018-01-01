@@ -44,7 +44,7 @@
 
 *[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#3-use-case-realization][3. Use Case Realization]]*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#31-briefly-description-of-figurex][3.1 Briefly Description of Figurex]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#31-briefly-description-of-figure_12][3.1 Briefly Description of Figure 12]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#311-user-panel-design][3.1.1 User Panel Design]]
 
