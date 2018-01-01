@@ -28,13 +28,13 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#211class-diagram][2.1.1 Class Diagram]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#212database-diagram][2.1.2 Database Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD#212---database-diagram][2.1.2 Database Diagram]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#213sequences-diagram][2.1.3 Sequence Diagram]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#213-sequence-diagram][2.1.3 Sequence Diagram]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#22architecture-design-of-web-application-of-semantic-document-classification][ 2.2 Architecture Design of Web Application of Semantic Document Classification]]
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#221login-page][2.2.1 Login Page]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#2-2-1-login-page][2.2.1 Login Page]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/wiki/SDD/#222register-page][2.2.2 Register Page]]
 
