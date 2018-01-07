@@ -555,10 +555,7 @@
 <h1>
     1. <a name="_Toc503094599">Introduction</a>
 </h1>
-<p>
-    &nbsp;&nbsp;The introduction should be approximately 0.5 to one page in length, and
-    should contain the following information:
-</p>
+
 <h2>
     <a name="_Toc503094600">1.1 Problem Statement</a>
 </h2>
