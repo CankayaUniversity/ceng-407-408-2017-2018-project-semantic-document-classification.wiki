@@ -76,7 +76,7 @@
 <div>
     <div>
         <p>
-            <a name="_Toc503094595">Table of Contents</a>
+            <a>Table of Contents</a>
             <strong></strong>
         </p>
     </div>
@@ -171,24 +171,16 @@
         </a>
     </p>
     <p>
-        <a>
-            &nbsp;&nbsp;3.1 Introduction
-        </a>
+        <a>&nbsp;&nbsp;3.1 Introduction</a>
     </p>
     <p>
-        <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.1 Purpose
-        </a>
+        <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.1 Purpose</a>
     </p>
     <p>
-        <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.2 Scope of Project
-        </a>
+        <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.2 Scope of Project</a>
     </p>
     <p>
-        <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary
-        </a>
+        <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary</a>
     </p>
     <p>
         <a>
@@ -217,7 +209,7 @@
     </p>
 
 ***
-
+<div>
     <p>
         <a>
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.3.1 Participants
@@ -404,8 +396,10 @@
         </a>
     </p>
 
-***
+</div>
 
+***
+<div>
     <p>
         <a>
             &nbsp;&nbsp;&nbsp;&nbsp;3.2.1 Semantic Document Approach
@@ -493,7 +487,7 @@
         </a>
     </p>
     <h1>
-        <a name="_Toc503094596">Abstract</a>
+        <a>Abstract</a>
     </h1>
     <p>
         &nbsp;&nbsp;The web is big and there are billions of text documents that cannot be
@@ -511,17 +505,17 @@
         includes WordNet and DBpedia methods.
     </p>
     <p>
-        <strong>Key words:<a name="_Toc503094597"> </a></strong>
+        <strong>Key words:</strong>
     </p>
     <p>
         <i>Information extraction, text clustering, natural language processing,
         machine learning, semantic</i>
     </p>
-
+</div>
 ***
-
+<div>
     <h1>
-        <a name="_Toc503094598">Özet:</a>
+        <a>Özet:</a>
     </h1>
     <p>
         &nbsp;&nbsp;Web büyüktür ve metnin sınıflandırılması, ilişkilendirilmesi veya
@@ -555,7 +549,6 @@
 <h1>
     1. <a name="_Toc503094599">Introduction</a>
 </h1>
-
 <h2>
     <a name="_Toc503094600">1.1 Problem Statement</a>
 </h2>
