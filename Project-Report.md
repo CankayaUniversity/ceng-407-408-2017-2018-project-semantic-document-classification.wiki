@@ -1041,7 +1041,6 @@
     <a>&nbsp;&nbsp;3.1 Introduction</a>
 </h2>
 <h3>
-
     <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.1 Purpose</a>
 </h3>
 <p>
@@ -1260,36 +1259,41 @@
     The user interface will be worked on web application.
 </p>
 <p align="center">
-    <img src="...">
+     [[https://i.hizliresim.com/Dy0azZ.png]]
+
     <em> Figure 1. Homepage Interface</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/By53mD.png]]
+
     <em> Figure 2. Click the Corpus Button</em>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/V31mJr.png]]
+
     <em> Figure 3. Click the Dataset Button</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+     [[https://i.hizliresim.com/V31d5j.png]]
+
     <em> Figure 4. Click the Cluster Button</em>
 </p>
 <p align="center">
-    <img src="...">
+     [[https://i.hizliresim.com/o6Rvg7.png]]
     <em> Figure 5. Click the File Button in Cluster</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/1Gl5B5.png]]
+
     <em> Figure 6. Click the Add Button for Loading Document</em>
 </p>
 <h4>
@@ -1317,7 +1321,8 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 Functional Requirements</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/8NqL9V.png]]
+
     <em> Figure 7: Use case Diagram</em>
 </p>
 <p>
@@ -1336,7 +1341,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/1GAZV1.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1372,7 +1377,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/ByBWb9.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1406,7 +1411,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/NOQ8BX.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1438,7 +1443,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/d7QM6Q.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1473,7 +1478,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/ZOypvo.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1510,7 +1515,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/XEzNg6.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1543,7 +1548,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/9DBA13.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1573,7 +1578,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/nJzy0M.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1613,7 +1618,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/ROmpY6.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1649,7 +1654,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/mJON5R.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1678,7 +1683,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/POjoqb.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -2027,7 +2032,8 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.1 Class Diagram</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/jQEYDW.png]]
+
     <em>Figure 1. Class Diagram of Semantic Document Classification System</em>
 </p>
 <p>
@@ -2048,7 +2054,8 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.2 Database Diagram</a>
 </h3>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/o6LzWR.png]]
+
     <em>
         Figure 2. Database Diagram of Semantic Document Classification System
     </em>
@@ -2079,7 +2086,8 @@
     <strong>Login Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/8NVNM1.png]]
+
     <em>Figure 3. Login to Web App. Interface for Admin and Participant</em>
 </p>
 <p>
@@ -2091,7 +2099,8 @@
     <strong>Register Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/lbMbqB.png]]
+
     <em>Figure 4. Register to Web App. Interface</em>
 </p>
 <p>
@@ -2105,7 +2114,8 @@
     <strong>Add Dataset to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/MaOa87.png]]
+
     <em>Figure 5. Add Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2120,7 +2130,8 @@
     <strong>List Dataset to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/o6b6ao.png]]
+
     <em>Figure 6. List Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2131,7 +2142,8 @@
     <strong>Remove Dataset to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/YOY81D.png]]
+
     <em>Figure 7. Remove Dataset to web App. Interface</em>
 </p>
 <p>
@@ -2145,7 +2157,8 @@
     <strong>Search Word From Documents to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/6yg80k.png]]
+
     <em>Figure 8. Search Word from Documents to Web App. Interface</em>
 </p>
 <p>
@@ -2157,7 +2170,8 @@
     <strong>Edit Dataset to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/EyGAXg.png]]
+
     <em>Figure 9. Edit Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2170,7 +2184,8 @@
     <strong>Edit User Information to Web Application</strong>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/a19A0O.png]]
+
     <em>Figure 10. Edit User Information to Web App. Interface</em>
 </p>
 <p>
@@ -2472,7 +2487,8 @@
     </h2>
 </div>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/lbMVqr.png]]
+
     <em>Figure 11. Activity Diagram For Semantic Document Classification</em>
 </p>
 <p>
@@ -2491,7 +2507,8 @@
     <a>&nbsp;&nbsp;3.5 Use caserealizations</a>
 </h2>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/2ELlBj.png]]
+
     <em>Figure 12. Semantic Document Classification Block Diagram</em>
 </p>
 <div>
@@ -2557,44 +2574,52 @@
     </h2>
 </div>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/XEaXg7.png]]
+
     <em> Figure 13. Home Page</em>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/pGdW3a.png]]
+
     <em> Figure 14. Register Page</em>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/V3kMjB.png]]
+
     <em> Figure 15. Login Page</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/By53mD.png]]
+
     <em> Figure 16. Click the Corpus Button</em>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/V31mJr.png]]
+
     <em> Figure 17. Click the Dataset Button</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/V31d5j.png]]
+
     <em> Figure 18. Click the Cluster Button</em>
 </p>
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/o6Rvg7.png]]
+
     <em> Figure 19. Click the File Button in Cluster</em>
 </p>
 
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://i.hizliresim.com/1Gl5B5.png]]
+
     <em> Figure 20. Click the Add Button for Loading Document</em>
 </p>
 <h1>
