@@ -759,7 +759,6 @@
 
 <p align="center">
     [[https://deeplearning4j.org/img/word2vec_diagrams.png]]
-
     <em>Figure1. Vektor Representation</em>
 </p>
 <p>
@@ -913,7 +912,6 @@
 </p>
 <p align="center">
     [[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
-
     <em>Figure2. Semantic Learning Curve</em>
 </p>
 <ol start="1" type="1">
@@ -991,7 +989,6 @@
 
 <p align="center">
     [[https://html2-f.scribdassets.com/ohohlv9c5h4bgi/images/3-165477c2f2.png]]
-
     <em> Figure3. Albert Einstein’s category</em>
 </p>
 <p>
@@ -1084,7 +1081,7 @@
     documents by word-based searching.
 </p>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp; 3.1.3 Glossary</a>
 </h3>
 <table border="1" cellspacing="1" cellpadding="1" width="700">
     <tbody>
