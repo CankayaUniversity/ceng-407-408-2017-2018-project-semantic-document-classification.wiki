@@ -122,7 +122,7 @@
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;2.1. Document Clustering
+            &nbsp;&nbsp;2.1 Document Clustering
         </a>
     </p>
     <p>
@@ -362,37 +362,37 @@
     </p>
     <p>
         <a>
-            3. Software Design Description
+            4. Software Design Description
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.1 Introduction
+            &nbsp;&nbsp;4.1 Introduction
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.1 Purpose
+            &nbsp;&nbsp;&nbsp;&nbsp;4.1.1 Purpose
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.2 Scope
+            &nbsp;&nbsp;&nbsp;&nbsp;4.1.2 Scope
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary
+            &nbsp;&nbsp;&nbsp;&nbsp;4.1.3 Glossary
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.1.4 Overview of document
+            &nbsp;&nbsp;&nbsp;&nbsp;4.1.4 Overview of document
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.2 Architecture design
+            &nbsp;&nbsp;4.2 Architecture design
         </a>
     </p>
 
@@ -402,88 +402,88 @@
 <div>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.2.1 Semantic Document Approach
+            &nbsp;&nbsp;&nbsp;&nbsp;4.2.1 Semantic Document Approach
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.1 Class Diagram
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.1 Class Diagram
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.2 Database Diagram
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.2 Database Diagram
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.3 Sequence Diagram
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.3 Sequence Diagram
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.3 Architecture Design of Web Application of Semantic Document
+            &nbsp;&nbsp;4.3 Architecture Design of Web Application of Semantic Document
             Classification
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Login Page
+            &nbsp;&nbsp;&nbsp;&nbsp;4.3.1 Login Page
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.3.2 Register Page
+            &nbsp;&nbsp;&nbsp;&nbsp;4.3.2 Register Page
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.3.3 Main Page
+            &nbsp;&nbsp;&nbsp;&nbsp;4.3.3 Main Page
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.4 Activity Diagram
+            &nbsp;&nbsp;4.4 Activity Diagram
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.5 Use case realizations
+            &nbsp;&nbsp;4.5 Use case realizations
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;3.5.1 Brief Description of Figure 12
+            &nbsp;&nbsp;&nbsp;&nbsp;4.5.1 Brief Description of Figure 12
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.1.1 User Panel Design
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5.1.1 User Panel Design
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.1.2 Admin Panel Design
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5.1.2 Admin Panel Design
         </a>
     </p>
     <p>
         <a>
-            &nbsp;&nbsp;3.6 User Interface Model
+            &nbsp;&nbsp;4.6 User Interface Model
         </a>
     </p>
     <p>
         <a>
-            4. Conclusions
+            5. Conclusions
         </a>
     </p>
     <p>
         <a>
-            5. Acknowledgement
+             Acknowledgement
         </a>
     </p>
     <p>
         <a>
-            6. References
+             References
         </a>
     </p>
     <h1>
@@ -1771,13 +1771,13 @@
     </li>
 </ul>
 <h1>
-    <a>3. Software Design Description</a>
+    <a>4. Software Design Description</a>
 </h1>
 <h2>
-    <a>&nbsp;&nbsp;3.1 Introduction</a>
+    <a>&nbsp;&nbsp;4.1 Introduction</a>
 </h2>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.1 Purpose</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.1.1 Purpose</a>
 </h3>
 <p>
     The purpose of this Software Design Document is providing the details of
@@ -1825,7 +1825,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.2 Scope</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.1.2 Scope</a>
 </h3>
 <p>
     This document contains a complete description of the design of Semantic
@@ -1850,7 +1850,7 @@
     documents by word-based searching.
 </p>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.1.3 Glossary</a>
 </h3>
 <table border="1" cellspacing="1" cellpadding="1" width="700">
     <tbody>
@@ -1963,7 +1963,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;3.1.4 Overview of document</a>
+    <a>&nbsp;&nbsp;&nbsp;4.1.4 Overview of document</a>
 </h3>
 <p>
     The remaining chapters and their contents are listed below.
@@ -1991,11 +1991,11 @@
 ***
 
 <h2>
-    <a>&nbsp;&nbsp;3.2 Architecture design</a>
+    <a>&nbsp;&nbsp;4.2 Architecture design</a>
 </h2>
 <div>
     <h2>
-        <a>&nbsp;&nbsp;&nbsp;&nbsp;3.2.1 Semantic Document Approach</a>
+        <a>&nbsp;&nbsp;&nbsp;&nbsp;4.2.1 Semantic Document Approach</a>
     </h2>
 </div>
 <p>
@@ -2019,7 +2019,7 @@
     going to be suitable for our project.
 </p>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.1 Class Diagram</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.1 Class Diagram</a>
 </h3>
 <p align="center">
     [[https://i.hizliresim.com/jQEYDW.png]]
@@ -2040,7 +2040,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.2 Database Diagram</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.2 Database Diagram</a>
 </h3>
 <p align="center">
     [[https://i.hizliresim.com/o6LzWR.png]]
@@ -2068,7 +2068,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1.3 Sequence Diagram</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.3 Sequence Diagram</a>
 </h3>
 <p>
     <strong>Login Web Application</strong>
@@ -2178,13 +2178,13 @@
 
 <div>
     <h2>
-        <a>&nbsp;&nbsp;3.3 Architecture Design of Web Application of Semantic Document
+        <a>&nbsp;&nbsp;4.3 Architecture Design of Web Application of Semantic Document
             Classification
         </a>
     </h2>
 </div>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Login Page</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.3.1 Login Page</a>
 </h3>
 <p>
     <strong>Summary:</strong>
@@ -2249,7 +2249,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 Register Page</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.3.2 Register Page</a>
 </h3>
 <p>
     <strong>Summary:</strong>
@@ -2301,7 +2301,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.3.3 Main Page</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.3.3 Main Page</a>
 </h3>
 <p>
     <strong>Summary:</strong>
@@ -2463,7 +2463,7 @@
 
 <div>
     <h2>
-        <a>&nbsp;&nbsp;3.4 Activity Diagram</a>
+        <a>&nbsp;&nbsp;4.4 Activity Diagram</a>
     </h2>
 </div>
 <p align="center">
@@ -2483,7 +2483,7 @@
 ***
 
 <h2>
-    <a>&nbsp;&nbsp;3.5 Use caserealizations</a>
+    <a>&nbsp;&nbsp;4.5 Use caserealizations</a>
 </h2>
 <p align="center">
     [[https://i.hizliresim.com/2ELlBj.png]]
@@ -2491,7 +2491,7 @@
 </p>
 <div>
     <h2>
-        <a>&nbsp;&nbsp;&nbsp;&nbsp;3.5.1 Brief Description of Figure 12</a>
+        <a>&nbsp;&nbsp;&nbsp;&nbsp;4.5.1 Brief Description of Figure 12</a>
     </h2>
 </div>
 <p>
@@ -2504,7 +2504,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.1.1 User Panel Design</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5.1.1 User Panel Design</a>
 </h3>
 <p>
     In student panel, user be able to interact with system. System has own user
@@ -2528,7 +2528,7 @@
     the system.
 </p>
 <h3>
-    <a>&nbsp;&nbsp;&nbsp;&nbsp;3.5.1.2 Admin Panel Design</a>
+    <a>&nbsp;&nbsp;&nbsp;&nbsp;4.5.1.2 Admin Panel Design</a>
 </h3>
 <p>
     In admin panel, admin be able to interact with system. System has own admin
@@ -2548,7 +2548,7 @@
 
 <div>
     <h2>
-        <a>&nbsp;&nbsp;3.6 User Interface Model</a>
+        <a>&nbsp;&nbsp;4.6 User Interface Model</a>
     </h2>
 </div>
 <p align="center">
@@ -2593,7 +2593,7 @@
     <em> Figure 20. Click the Add Button for Loading Document</em>
 </p>
 <h1>
-    <a>4. Conclusions</a>
+    <a>5. Conclusions</a>
 </h1>
 <p>
     &nbsp;&nbsp;We have more than one document. Today, text documents; the internet, e-mail
@@ -2620,7 +2620,7 @@
     easily.
 </p>
 <h1>
-    <a>5. Acknowledgement</a>
+    <a>Acknowledgement</a>
 </h1>
     <p>
         &nbsp;&nbsp;Our consultant in the project, Erdoğan Doğdu, helped us very much and
@@ -2630,7 +2630,7 @@
         colleagues for their support while doing the project.
     </p>
 <h1>
-    <a>6. References</a>
+    <a>References</a>
 </h1>
 <p>
     [1] N.Y. Saiyad,H.B. Prajapati, and V.K. Dabhi. “A survey of Document
