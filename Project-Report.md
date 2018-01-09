@@ -1850,7 +1850,6 @@
     documents by word-based searching.
 </p>
 <h3>
-
     <a>&nbsp;&nbsp;&nbsp;&nbsp;3.1.3 Glossary</a>
 </h3>
 <table border="1" cellspacing="1" cellpadding="1" width="700">
@@ -1964,7 +1963,7 @@
 ***
 
 <h3>
-    <a>&nbsp;&nbsp;&nbsp.1.4 Overview of document</a>
+    <a>&nbsp;&nbsp;&nbsp;3.1.4 Overview of document</a>
 </h3>
 <p>
     The remaining chapters and their contents are listed below.
