@@ -758,7 +758,8 @@
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://deeplearning4j.org/img/word2vec_diagrams.png]]
+
     <em>Figure1. Vektor Representation</em>
 </p>
 <p>
@@ -911,7 +912,8 @@
     they provide the following potential use cases and the like [10].
 </p>
 <p align="center">
-    <img src="...">
+    [[http://www.linkeddatatools.com/images/semantic-web-learning-curve.png]]
+
     <em>Figure2. Semantic Learning Curve</em>
 </p>
 <ol start="1" type="1">
@@ -988,7 +990,8 @@
 ***
 
 <p align="center">
-    <img src="...">
+    [[https://html2-f.scribdassets.com/ohohlv9c5h4bgi/images/3-165477c2f2.png]]
+
     <em> Figure3. Albert Einstein’s category</em>
 </p>
 <p>
