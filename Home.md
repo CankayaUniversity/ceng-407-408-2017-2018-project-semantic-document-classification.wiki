@@ -6,3 +6,4 @@ Welcome to the ceng-407-408-project-semantic-document-classification wiki!
 * [Website](https://semanticdocumentclustering.wordpress.com/)
 * Software Design Document **(SDD)**
 * [Project Report PDF](http://m.yollayap.com/bbtc/151551359343.pdf)
+* [Project Presentation PDF](http://m.yollayap.com/bbtc/1515943673846.pdf)
