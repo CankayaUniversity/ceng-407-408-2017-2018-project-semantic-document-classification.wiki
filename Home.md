@@ -8,4 +8,4 @@ Welcome to the ceng-407-408-project-semantic-document-classification wiki!
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1PRkXVFp8PryCZ96_zk7xSLOnAoUdJZ5kltq8iRjvVPI/edit?usp=sharing)
 * [Project Report PDF](http://m.yollayap.com/bbtc/1520501497891.pdf)
 * [Project Presentation PDF](http://m.yollayap.com/bbtc/1520501188638.pdf)
-* [Test Plan](https://docs.google.com/edit?usp=14gyl9BcK6A20BfpER71S1uQW7A8LLFloVpCk8SPnOnk)
+* [Test Plan]()
