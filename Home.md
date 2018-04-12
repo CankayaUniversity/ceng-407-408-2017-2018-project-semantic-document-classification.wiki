@@ -7,5 +7,5 @@ Welcome to the ceng-407-408-project-semantic-document-classification wiki!
 * Software Design Document **(SDD)**
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1PRkXVFp8PryCZ96_zk7xSLOnAoUdJZ5kltq8iRjvVPI/edit?usp=sharing)
 * [Project Report PDF](http://m.yollayap.com/bbtc/1523564328585.pdf)
-* [Project Presentation PDF](http://m.yollayap.com/bbtc/1520501188638.pdf)
+* [Project Presentation PDF](http://m.yollayap.com/bbtc/1523564756530.pdf)
 * Test Plan
