@@ -157,7 +157,7 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 
 *** 2.1.1	Class Diagram
 
-[[https://i.hizliresim.com/jQEYDW.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/classdiagram%20(2).png]]
 
 /Figure 1. Class Diagram of Semantic Document Classification System/
 
@@ -165,7 +165,7 @@ As figure 1, represents the static structure of the system. This diagram shows t
 
 *** 2.1.2   Database Diagram
 
-[[https://i.hizliresim.com/o6LzWR.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/databasediagram%20(2).png]]
 
 /Figure 2. Database Diagram of Semantic Document Classification System/
 
@@ -175,7 +175,7 @@ As mentioned in the Figure 2, there are related tables. the relations between th
 
 *Login Web Application*
 
-[[https://i.hizliresim.com/8NVNM1.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/login%20uml.png]]
 
 /Figure 3. Login to Web App. Interface for Admin and Participant/
 
@@ -183,7 +183,7 @@ In figure 3, Admin and User Enter Information in Login Page, then the system sen
 
 *Register Web Application*
 
-[[https://i.hizliresim.com/lbMbqB.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/register%20uml.png]]
 
 /Figure 4. Register to Web App. Interface/
 
@@ -191,7 +191,7 @@ As Figure 4, User enters the personal information like as name, surname, e-mail,
 
 *Add Dataset to Web Application*
 
-[[https://i.hizliresim.com/MaOa87.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/adddataset%20uml.png]]
 
 /Figure 5. Add Dataset to Web App. Interface/
 
@@ -199,7 +199,7 @@ As Figure 5, The user enters the URL of the new dataset in the allocated space a
 
 *List Dataset to Web Application*
 
-[[https://i.hizliresim.com/o6b6ao.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/listdataset%20uml.png]]
 
 /Figure 6. List Dataset to Web App. Interface/
 
@@ -207,7 +207,7 @@ As Figure 6, The user click the "List Dataset" button and datasets are showed by
 
 *Remove Dataset to Web Application*
 
-[[https://i.hizliresim.com/YOY81D.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/remove%20uml.png]]
 
 /Figure 7. Remove Dataset to web App. Interface/
 
@@ -215,7 +215,7 @@ As Figure 7, The user select Dataset and then click the "Remove Dataset" button 
 
 *Search Word From Documents to Web Application*
 
-[[https://i.hizliresim.com/6yg80k.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/search%20uml.png]]
 
 /Figure 8. Search Word from Documents to Web App. Interface/
 
@@ -223,7 +223,7 @@ As Figure 8, The user who want to search ,enters word. System searchs  in Databa
 
 *Edit Dataset to Web Application*
 
-[[https://i.hizliresim.com/EyGAXg.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/editdataset%20uml.png]]
 
 /Figure 9. Edit Dataset to Web App. Interface/
 
@@ -231,7 +231,7 @@ As Figure 9, The admin can edit all Dataset Information. Admin can Edit Dataset,
 
 *Edit User Information to Web Application*
 
-[[https://i.hizliresim.com/a19A0O.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Userinfo%20uml.png]]
 
 /Figure 10. Edit User Information to Web App. Interface/
 
@@ -339,7 +339,7 @@ The admin edit the relevant fields at the user's request and saves them to the s
 
 ** 2.3 Activity Diagram
 
-[[https://i.hizliresim.com/lbMVqr.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/activity%20diagram.png]]
 
 /Figure 11. Activity Diagram For Semantic Document Classification/
 
@@ -347,7 +347,7 @@ As figure 11, the program works as follows. the user logs in to the system. He/s
 
 * 3. USE CASE REALIZATIONS
 
-[[https://i.hizliresim.com/2ELlBj.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/usecasediagram.png]]
 
 /Figure 12. Semantic Document Classification Block Diagram/
 
