@@ -146,7 +146,7 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-[[https://i.hizliresim.com/8NqL9V.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/usecasediagram.png]]
 
 /Figure7.Use case Diagram/ 
 
@@ -154,7 +154,7 @@ In /Figure7/,There are two user entries in the semantic document clustering syst
 
 *** Use Case: Login and Exit
 *** Diagram:
-[[https://i.hizliresim.com/1GAZV1.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/loginexit.png]]
 
 *Briefly Description:*
 Describes the action that are admin and users who wish the use the system can performed. It can use both admin and user Login and Exit function. In addition, the administrator can use the login function of the diagram as admin.
@@ -168,7 +168,7 @@ Describes the action that are admin and users who wish the use the system can pe
 
 *** Use Case: Register
 *** Diagram:
-[[https://i.hizliresim.com/ByBWb9.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/register.png]]
 
 *Briefly Description:*
 Contains operations that the user of the system can perform.
@@ -183,7 +183,7 @@ Contains operations that the user of the system can perform.
 
 *** Use Case: Search
 *** Diagram:
-[[https://i.hizliresim.com/NOQ8BX.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/search.png]]
 
 *Briefly Description:*
 The user after selecting search buttoni user can searching by keywords. If the user click the search button, he/she can access all document that contains searched keyword.
@@ -197,7 +197,7 @@ The user after selecting search buttoni user can searching by keywords. If the u
 *** Use Case: Add Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/d7QM6Q.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/adddataset.png]]
 
 *Briefly Description:*
 This function allows users to add dataset. In this way, user can access all datasets that are not classified or want to be classified.
@@ -212,7 +212,7 @@ This function allows users to add dataset. In this way, user can access all data
 *** Use Case: Choose Classification Method
 *** Diagram:
 
-[[https://i.hizliresim.com/ZOypvo.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/choose.png]]
 
 *Briefly Description:*
 When the user clicks on this button, two options will be available. The first option Semantic is Word Embedding. With these methods, they will be able to classify the documents they upload.
@@ -227,7 +227,7 @@ When the user clicks on this button, two options will be available. The first op
 *** Use Case: See Success Score
 *** Diagram:
 
-[[https://i.hizliresim.com/XEzNg6.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/success.png]]
 
 *Briefly Description:*
 As a result, the user has used the method of classification which made her success will be able to see the percent.
@@ -241,7 +241,7 @@ As a result, the user has used the method of classification which made her succe
 *** Use Case: Do Test
 *** Diagram:
 
-[[https://i.hizliresim.com/9DBA13.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/test.png]]
 
 *Briefly Description:*
 User classification do here how accurate tests whether.Success in all methods of classification sees the percentages.
@@ -255,7 +255,7 @@ User classification do here how accurate tests whether.Success in all methods of
 *** Use Case: List Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/nJzy0M.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/List%20Dataset.png]]
 
 *Briefly Description:*
 
@@ -271,7 +271,7 @@ The system offers one options for the user. This option is List Datasets. If the
 *** Use Case: Remove Dataset
 *** Diagram:
 
-[[https://i.hizliresim.com/ROmpY6.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/removedataset.png]]
 
 *Briefly Description:*
 
@@ -287,7 +287,7 @@ The system offers one options for the user. This option is Remove Datasets. If t
 *** Use Case: Edit Datasets
 *** Diagram:
 
-[[https://i.hizliresim.com/mJON5R.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/editdataset.png]]
 
 *Briefly Description:*:
 The admin here can do what they want to play on all the documents within the site deletes adds new documents it wants.
@@ -302,7 +302,7 @@ The admin here can do what they want to play on all the documents within the sit
 *** Use Case: Edit User Information
 *** Diagram:
 
-[[https://i.hizliresim.com/POjoqb.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/edituserinfo.png]]
 
 *Briefly Description:*
 Here all users logged in on the site administrator documentation. How can I see which users have used the method.
