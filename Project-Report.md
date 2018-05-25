@@ -1313,7 +1313,7 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 Functional Requirements</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/8NqL9V.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/usecasediagram.png]]
     <em> Figure 7: Use case Diagram</em>
 </p>
 <p>
@@ -1332,7 +1332,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/1GAZV1.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/loginexit.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1368,7 +1368,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/ByBWb9.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/register.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1402,7 +1402,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/NOQ8BX.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/search.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1434,7 +1434,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/d7QM6Q.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/adddataset.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1469,7 +1469,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/ZOypvo.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/choose.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1506,7 +1506,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/XEzNg6.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/success.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1539,7 +1539,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/9DBA13.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/test.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1569,7 +1569,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/nJzy0M.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/List%20Dataset.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1609,7 +1609,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/ROmpY6.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/removedataset.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1645,7 +1645,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/mJON5R.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/editdataset.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -1674,7 +1674,7 @@
     <a>Diagram:</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/POjoqb.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/edituserinfo.png]]
 </p>
 <p>
     <strong>Briefly Description:</strong>
@@ -2022,7 +2022,7 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.1 Class Diagram</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/jQEYDW.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/classdiagram%20(2).png]]
     <em>Figure 1. Class Diagram of Semantic Document Classification System</em>
 </p>
 <p>
@@ -2043,7 +2043,7 @@
     <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1.2 Database Diagram</a>
 </h3>
 <p align="center">
-    [[https://i.hizliresim.com/o6LzWR.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/databasediagram%20(2).png]]
     <em>
         Figure 2. Database Diagram of Semantic Document Classification System
     </em>
@@ -2074,7 +2074,7 @@
     <strong>Login Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/8NVNM1.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/login%20uml.png]]
     <em>Figure 3. Login to Web App. Interface for Admin and Participant</em>
 </p>
 <p>
@@ -2086,7 +2086,7 @@
     <strong>Register Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/lbMbqB.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/register%20uml.png]]
     <em>Figure 4. Register to Web App. Interface</em>
 </p>
 <p>
@@ -2100,7 +2100,7 @@
     <strong>Add Dataset to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/MaOa87.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/adddataset%20uml.png]]
     <em>Figure 5. Add Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2115,7 +2115,7 @@
     <strong>List Dataset to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/o6b6ao.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/listdataset%20uml.png]]
     <em>Figure 6. List Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2126,7 +2126,7 @@
     <strong>Remove Dataset to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/YOY81D.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/remove%20uml.png]]
     <em>Figure 7. Remove Dataset to web App. Interface</em>
 </p>
 <p>
@@ -2140,7 +2140,7 @@
     <strong>Search Word From Documents to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/6yg80k.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/search%20uml.png]]
     <em>Figure 8. Search Word from Documents to Web App. Interface</em>
 </p>
 <p>
@@ -2152,7 +2152,7 @@
     <strong>Edit Dataset to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/EyGAXg.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/editdataset%20uml.png]]
     <em>Figure 9. Edit Dataset to Web App. Interface</em>
 </p>
 <p>
@@ -2165,7 +2165,7 @@
     <strong>Edit User Information to Web Application</strong>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/a19A0O.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Userinfo%20uml.png]]
     <em>Figure 10. Edit User Information to Web App. Interface</em>
 </p>
 <p>
@@ -2467,7 +2467,7 @@
     </h2>
 </div>
 <p align="center">
-    [[https://i.hizliresim.com/lbMVqr.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/activity%20diagram.png]]
     <em>Figure 11. Activity Diagram For Semantic Document Classification</em>
 </p>
 <p>
@@ -2486,7 +2486,7 @@
     <a>&nbsp;&nbsp;4.5 Use caserealizations</a>
 </h2>
 <p align="center">
-    [[https://i.hizliresim.com/2ELlBj.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/usecasediagram.png]]
     <em>Figure 12. Semantic Document Classification Block Diagram</em>
 </p>
 <div>
