@@ -34,34 +34,28 @@
 
 # Table of Contents
 
- 1. User Guide for Users .........................................3
- 1.1. Register to Web Application..............................3
+ 1. User Guide for Users ............................................3
+ 1.1. Register to Web Application....................................3
 
- 1.2. Login to Web Application.................................4
+ 1.2. Login to Web Application.......................................4
 
- 1.3. Fill the Information...........................................5
+ 1.3. Select Data Language...........................................5
 
- 1.4. Search / Select Company..................................6
+ 1.4. Select News Item...............................................6
 
- 1.5. Company Information......................................7
+ 1.5. Select File ...................................................7
 
- 1.6. Interview...........................................................8
+ 1.6. Select the Classification Types and Classification.............8
 
- 2. User Guide for Company Administrator .......9
+ 2.  User Guide for System Administrator............................9
 
- 2.1. Company Admin Dashboard............................9
+ 2.1. Administrator Login........................................9
 
- 2.2. Check / Feedback............................................10
+ 2.2. Admin Dashboard...............................................10
 
- 3. User Guide for System Administrator ...........11
+ 3.3. Add Data...................................................11
 
- 3.1. Administrator Login.........................................11
-
- 3.2. Admin Dashboard............................................12
-
- 3.3. Add Company..................................................13
-
- 3.4. Remove Company............................................14
+ 3.4. Remove Data................................................12
 
                                                            2
 
@@ -120,9 +114,68 @@ The user must register to login for web application system.
 
                                                             4
 
-# 1.3. Fill the Information
+# 1.3. Select Data Language
+
+[![image](https://i.hizliresim.com/j6zVDr.png)](https://hizliresim.com/j6zVDr)
 
 
+## General Description
+
+ The user will select the usage that the user wants to see.
+
+## Initial Step-By-Step Description
+
+The user does not have to be logged in to the web application system for this system.
+
+1. The user selects the desired reading language.
+
+2. The user clicks the language they want to read.
+
+
+## Exception Path
+
+1. The user clicks the language they want to read.
+
+2. The system cannot update information from database system.
+
+3.The system gets error message to connection from database system.
+
+
+
+                                                               5
+
+
+#  1.4. Select News Item
+
+[![image](https://i.hizliresim.com/aYP2b4.png)](https://hizliresim.com/aYP2b4)
+
+## General Description
+
+The user selects specialty area, browses through categories, searches by keywords, explores by field of study and the list will come up with the appropriate companies and selects a company if the company has a quota.
+
+## Initial Step-By-Step Description
+
+The user must be logged in to web application system for select the company in list.
+
+1. The user selects for the company he/she wants to do internship after company listed.
+
+2. The user will be able to choose according to his/her preference and quota.
+
+3. The user clicks the OK button.
+
+## Exception Path
+
+1. The user selects a company from list.
+
+2. The user after selected a company, clicks OK button.
+
+3. System alerts the user that the quota is full.
+
+4. System alerts the user that not suitable company for specialty area.
+
+5. The system gets error message display.
+
+                                                             6
 
 
 
