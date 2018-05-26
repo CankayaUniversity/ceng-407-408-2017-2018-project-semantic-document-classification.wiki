@@ -94,4 +94,5 @@ Exception Path
 
 # 1.2. Login to Web Application
 
-[url=https://hizliresim.com/7D2MBm][img]https://i.hizliresim.com/7D2MBm.png[/img][/url]
+
+![]([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
