@@ -65,4 +65,9 @@
 
                                                            2
 
-# 
+
+# 1. User Guide for Users
+
+1.1. Register to Web Application
+
+[![image](https://i.hizliresim.com/dB4kOQ.png)](https://hizliresim.com/dB4kOQ)
