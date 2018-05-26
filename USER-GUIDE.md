@@ -1,4 +1,4 @@
-![](https://hizliresim.com/7D2MBm)![]
+
 (https://camo.githubusercontent.com/9c7dc429b0be34b954c0b75ca891879a2f7d81b8/687474703a2f2f6936332e74696e797069632e636f6d2f313233727932622e6a7067)
 
                                               ÇANKAYA UNIVERSITY
@@ -71,18 +71,18 @@
 1.1. Register to Web Application
 
 [![image](https://i.hizliresim.com/dB4kOQ.png)](https://hizliresim.com/dB4kOQ)
-
-General Description
+                        Figure 1: Register to Web Application
+## General Description
 
 The user indicates his/her personal information.
 
-Initial Step-By-Step Description
+## Initial Step-By-Step Description
 
 1. The user indicates the personal information like as name,surname, password, email address, phone, city,address.
 
 2. The user clicks request new account button.
 
-Exception Path
+## Exception Path
 
 1. The user indicates the information like as name, surname, email, and password.
 
@@ -93,7 +93,36 @@ Exception Path
                                                             3
 
 # 1.2. Login to Web Application
+([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
+                    Figure 2:Login to Web Application
 
-![]([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
+## General Description
+
+The user types username and password to login the web application system.
+
+## Initial Step-By-Step Description
+
+The user must register to login for web application system.
+
+1. The user types username and password.
+
+2. The user clicks the login button.
+
+3. The user login successfully accesses the web application system.
+
+## Exception Path
+
+1. The user types wrong username or email.
+
+2. The system does not allow login to web application system.
+
+3. A notice message or error message display.
+
+                                                            4
+
+# 1.3. Fill the Information
+
+
+
 
 
