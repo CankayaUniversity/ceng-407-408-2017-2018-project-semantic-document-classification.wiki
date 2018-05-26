@@ -107,29 +107,26 @@ Scrum includes Daily meetings in its scale and these meetings takes maxiumum 15 
 *** 3.1.1 User Interface
 The user interface will be worked on web application.
 
- [[https://i.hizliresim.com/Dy0azZ.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/homepage.png]]
 
 /Figure 1. Homepage Interface/
 
- [[https://i.hizliresim.com/By53mD.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/datasetbutton.png]]
 
-/Figure 2. Click the Corpus Button/
+/Figure 2. Click the Dataset Button/
  
- [[https://i.hizliresim.com/V31mJr.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/clusterbutton.png]]
 
-/Figure 3. Click the Dataset Button/
+/Figure 3. Click the Cluster Button/
 
- [[https://i.hizliresim.com/V31d5j.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/dotestbutton.png]]
 
-/Figure 4. Click the Cluster Button/
+/Figure 4. Click the Do test Button/
 
- [[https://i.hizliresim.com/o6Rvg7.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/seesuccessbutton.png]]
 
 /Figure 5. Click the File Button in Cluster/
 
- [[https://i.hizliresim.com/1Gl5B5.png]]
-
-/Figure 6. Click the Add Button for Loading Document/
 
 
 *** 3.1.2 Hardware Interfaces
