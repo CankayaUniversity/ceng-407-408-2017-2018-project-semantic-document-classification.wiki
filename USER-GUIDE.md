@@ -71,3 +71,23 @@
 1.1. Register to Web Application
 
 [![image](https://i.hizliresim.com/dB4kOQ.png)](https://hizliresim.com/dB4kOQ)
+
+General Description
+
+The user indicates his/her personal information.
+
+Initial Step-By-Step Description
+
+1. The user indicates the personal information like as name,surname, password, email address, phone, city,address.
+
+2. The user clicks request new account button.
+
+Exception Path
+
+1. The user indicates the information like as name, surname, email, and password.
+
+2. The system detects invalid mail or used email.
+
+3. A notice message or error message display.
+
+                                                            3
