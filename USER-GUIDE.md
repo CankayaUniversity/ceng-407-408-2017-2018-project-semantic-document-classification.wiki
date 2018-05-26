@@ -29,10 +29,10 @@
                                                      201211026
 
                                         Advisor: Prof. Dr. ERDOĞAN DOĞDU
-# gvykv
 
 
-Table of Contents
+
+# Table of Contents
 
 1. User Guide for Users .........................................3
 
