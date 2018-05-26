@@ -90,15 +90,13 @@
 
 *Figure 15.* Login Page
 
-*Figure 16.* Click the Corpus Button
+*Figure 16.* Click the Dataset Button
 
-*Figure 17.* Click the Dataset Button
+*Figure 17.* Click the Cluster Button
 
-*Figure 18.* Click the Cluster Button
+*Figure 18.* Click the Do test Button 
 
-*Figure 19.* Click the File Button in Cluster
-
-*Figure 20.* Click the Add Button for Loading Document
+*Figure 19.* Click the See Success Score Button
 
 
 
@@ -365,37 +363,34 @@ In admin panel, admin be able to interact with system. System has own admin main
 
 * 4. INTERFACE DESIGN
 ** 4.1 User Interface Model 
-[[https://i.hizliresim.com/XEaXg7.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/homepage.png]]
 
 /Figure 13. Home Page/
 
-[[https://i.hizliresim.com/pGdW3a.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/RegisterPage.png]]
 
 /Figure 14. Register Page/
 
-[[https://i.hizliresim.com/V3kMjB.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/login.png]]
 
 /Figure 15. Login Page/
 
- [[https://i.hizliresim.com/By53mD.png]]
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/datasetbutton.png]]
 
-/Figure 16. Click the Corpus Button/
+/Figure 16. Click the Dataset Button/
 
- [[https://i.hizliresim.com/V31mJr.png]]
 
-/Figure 17. Click the Dataset Button/
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/clusterbutton.png]]
 
- [[https://i.hizliresim.com/V31d5j.png]]
+/Figure 17. Click the Cluster Button/
 
-/Figure 18. Click the Cluster Button/
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/dotestbutton.png]]
 
- [[https://i.hizliresim.com/o6Rvg7.png]]
+/Figure 18. Click the Do test Button/
 
-/Figure 19. Click the File Button in Cluster/
+ [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/seesuccessbutton.png]]
 
- [[https://i.hizliresim.com/1Gl5B5.png]]
-
-/Figure 20. Click the Add Button for Loading Document/
+/Figure 19. Click the See Success Score Button/
 
 *5. REFERENCES*
 [1]  M. P. Naik, H. B. Prajapati, V. K. Dabhi. "A survey on semantic document clustering" Retrieved August, 2015 Available: [[http://ieeexplore.ieee.org/abstract/document/7226036/?reload=true][http://ieeexplore.ieee.org/abstract/document/7226036/?reload=true]]
