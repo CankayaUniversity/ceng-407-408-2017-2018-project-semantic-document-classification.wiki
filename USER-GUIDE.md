@@ -1,4 +1,4 @@
- ![] 
+![]
 (https://camo.githubusercontent.com/9c7dc429b0be34b954c0b75ca891879a2f7d81b8/687474703a2f2f6936332e74696e797069632e636f6d2f313233727932622e6a7067)
 
                                               ÇANKAYA UNIVERSITY
@@ -94,5 +94,6 @@ Exception Path
 
 # 1.2. Login to Web Application
 
-
 ![]([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
+
+
