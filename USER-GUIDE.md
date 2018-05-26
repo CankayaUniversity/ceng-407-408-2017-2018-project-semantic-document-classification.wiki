@@ -91,3 +91,7 @@ Exception Path
 3. A notice message or error message display.
 
                                                             3
+
+# 1.2. Login to Web Application
+
+[url=https://hizliresim.com/7D2MBm][img]https://i.hizliresim.com/7D2MBm.png[/img][/url]
