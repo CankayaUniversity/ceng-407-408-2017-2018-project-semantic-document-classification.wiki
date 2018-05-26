@@ -34,34 +34,35 @@
 
 # Table of Contents
 
-1. User Guide for Users .........................................3
+ 1. User Guide for Users .........................................3
+ 1.1. Register to Web Application..............................3
 
-1.1. Register to Web Application..............................3
+ 1.2. Login to Web Application.................................4
 
-1.2. Login to Web Application.................................4
+ 1.3. Fill the Information...........................................5
 
-1.3. Fill the Information...........................................5
+ 1.4. Search / Select Company..................................6
 
-1.4. Search / Select Company..................................6
+ 1.5. Company Information......................................7
 
-1.5. Company Information......................................7
+ 1.6. Interview...........................................................8
 
-1.6. Interview...........................................................8
+ 2. User Guide for Company Administrator .......9
 
-2. User Guide for Company Administrator .......9
+ 2.1. Company Admin Dashboard............................9
 
-2.1. Company Admin Dashboard............................9
+ 2.2. Check / Feedback............................................10
 
-2.2. Check / Feedback............................................10
+ 3. User Guide for System Administrator ...........11
 
-3. User Guide for System Administrator ...........11
+ 3.1. Administrator Login.........................................11
 
-3.1. Administrator Login.........................................11
+ 3.2. Admin Dashboard............................................12
 
-3.2. Admin Dashboard............................................12
+ 3.3. Add Company..................................................13
 
-3.3. Add Company..................................................13
+ 3.4. Remove Company............................................14
 
-3.4. Remove Company............................................14
+                                                           2
 
-2
+# 
