@@ -1256,37 +1256,33 @@
     The user interface will be worked on web application.
 </p>
 <p align="center">
-     [[https://i.hizliresim.com/Dy0azZ.png]]
+     [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/homepage.png]]
      <em> Figure 1. Homepage Interface</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://i.hizliresim.com/By53mD.png]]
-    <em> Figure 2. Click the Corpus Button</em>
-</p>
-<p align="center">
-    [[https://i.hizliresim.com/V31mJr.png]]
-    <em> Figure 3. Click the Dataset Button</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/datasetbutton.png]]
+    <em> Figure 2. Click the Dataset Button</em>
 </p>
 
 ***
 
 <p align="center">
-     [[https://i.hizliresim.com/V31d5j.png]]
+     [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/clusterbutton.png]]
     <em> Figure 4. Click the Cluster Button</em>
 </p>
 <p align="center">
-     [[https://i.hizliresim.com/o6Rvg7.png]]
-    <em> Figure 5. Click the File Button in Cluster</em>
+     [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/dotestbutton.png]]
+    <em> Figure 5. Click the Do test Button</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://i.hizliresim.com/1Gl5B5.png]]
-    <em> Figure 6. Click the Add Button for Loading Document</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/seesuccessbutton.png]]
+    <em> Figure 6. Click the See Success Score Button</em>
 </p>
 <h4>
     <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1.2 Hardware interfaces</a>
@@ -2552,45 +2548,41 @@
     </h2>
 </div>
 <p align="center">
-    [[https://i.hizliresim.com/XEaXg7.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/homepage.png]]
     <em> Figure 13. Home Page</em>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/pGdW3a.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/RegisterPage.png]]
     <em> Figure 14. Register Page</em>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/V3kMjB.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/login.png]]
     <em> Figure 15. Login Page</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://i.hizliresim.com/By53mD.png]]
-    <em> Figure 16. Click the Corpus Button</em>
-</p>
-<p align="center">
-    [[https://i.hizliresim.com/V31mJr.png]]
-    <em> Figure 17. Click the Dataset Button</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/datasetbutton.png]]
+    <em> Figure 16. Click the Dataset Button</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://i.hizliresim.com/V31d5j.png]]
-    <em> Figure 18. Click the Cluster Button</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/clusterbutton.png]]
+    <em> Figure 17. Click the Cluster Button</em>
 </p>
 <p align="center">
-    [[https://i.hizliresim.com/o6Rvg7.png]]
-    <em> Figure 19. Click the File Button in Cluster</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/dotestbutton.png]]
+    <em> Figure 18. Click the Do test Button</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://i.hizliresim.com/1Gl5B5.png]]
-    <em> Figure 20. Click the Add Button for Loading Document</em>
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/seesuccessbutton.png]]
+    <em> Figure 19. Click the See Success Score Button</em>
 </p>
 <h1>
     <a>5. Conclusions</a>
