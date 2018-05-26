@@ -1,37 +1,37 @@
-![](https://camo.githubusercontent.com/9c7dc429b0be34b954c0b75ca891879a2f7d81b8/687474703a2f2f6936332e74696e797069632e636f6d2f313233727932622e6a7067)
+                                                      ![](https://camo.githubusercontent.com/9c7dc429b0be34b954c0b75ca891879a2f7d81b8/687474703a2f2f6936332e74696e797069632e636f6d2f313233727932622e6a7067)
 ÇANKAYA UNIVERSITY
 
-FACULTY OF ENGINEERING
+                                            FACULTY OF ENGINEERING
 
-COMPUTER ENGINEERING DEPARTMENT
+                                       COMPUTER ENGINEERING DEPARTMENT
 
-User Guide
-
-v1.1
-
-
-
-CENG 408
-
-
-Semantıc Document Classification
+                                                   User Guide
 
 
 
 
-Merve Uğur
 
-201211051
+                                                   CENG 408
 
-Nihan Gümüş
 
-201311023
+                                         Semantıc Document Classification
 
-Mustafa Güngör
 
-201211026
 
-Advisor: Prof. Dr. ERDOĞAN DOĞDU
+
+                                                     Merve Uğur
+
+                                                     201211051
+
+                                                    Nihan Gümüş
+
+                                                     201311023
+
+                                                  Mustafa Güngör
+
+                                                     201211026
+
+                                        Advisor: Prof. Dr. ERDOĞAN DOĞDU
 
 
 Table of Contents
