@@ -10,4 +10,4 @@ Welcome to the ceng-407-408-project-semantic-document-classification wiki!
 * [Project Presentation PDF](http://m.yollayap.com/bbtc/1527323004838.pdf)
 * Test Plan
 * [Project Poster](http://m.yollayap.com/bbtc/1527425303137.pdf)
-* [Project Video]()
+* [Project Video](https://www.youtube.com/watch?v=oBnf7Y7lLa4&feature=youtu.be)
