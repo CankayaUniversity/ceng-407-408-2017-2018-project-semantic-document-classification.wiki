@@ -32,7 +32,7 @@
 
 
 
-# Table of Contents
+##  Table of Contents
 
  1. User Guide for Users ............................................3
  1.1. Register to Web Application....................................3
@@ -53,30 +53,30 @@
 
  2.2. Admin Dashboard...............................................10
 
- 3.3. Add Data......................................................11
+ 2.3. Add Data......................................................11
 
  
 
                                                            2
 
 
-# 1. User Guide for Users
+##  1. User Guide for Users
 
 1.1. Register to Web Application
 
 [![image](https://i.hizliresim.com/dB4kOQ.png)](https://hizliresim.com/dB4kOQ)
                         Figure 1: Register to Web Application
-## General Description
+###  General Description
 
 The user indicates his/her personal information.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 1. The user indicates the personal information like as name,surname, password, email address, phone, city,address.
 
 2. The user clicks request new account button.
 
-## Exception Path
+###  Exception Path
 
 1. The user indicates the information like as name, surname, email, and password.
 
@@ -86,15 +86,15 @@ The user indicates his/her personal information.
 
                                                             3
 
-# 1.2. Login to Web Application
+##  1.2. Login to Web Application
 ([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
                     Figure 2:Login to Web Application
 
-## General Description
+###  General Description
 
 The user types username and password to login the web application system.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The user must register to login for web application system.
 
@@ -104,7 +104,7 @@ The user must register to login for web application system.
 
 3. The user login successfully accesses the web application system.
 
-## Exception Path
+###  Exception Path
 
 1. The user types wrong username or email.
 
@@ -114,16 +114,16 @@ The user must register to login for web application system.
 
                                                             4
 
-# 1.3. Select Data Language
+##  1.3. Select Data Language
 
 [![image](https://i.hizliresim.com/j6zVDr.png)](https://hizliresim.com/j6zVDr)
 
 
-## General Description
+###  General Description
 
  The user will select the usage that the user wants to see.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The user does not have to be logged in to the web application system for this system.
 
@@ -132,7 +132,7 @@ The user does not have to be logged in to the web application system for this sy
 2. The user clicks the language they want to read.
 
 
-## Exception Path
+###  Exception Path
 
 1. The user clicks the language they want to read.
 
@@ -145,14 +145,14 @@ The user does not have to be logged in to the web application system for this sy
                                                                5
 
 
-#  1.4. Select News Item
+##   1.4. Select News Item
 
 [![image](https://i.hizliresim.com/aYP2b4.png)](https://hizliresim.com/aYP2b4)
 
-## General Description
+### ## General Description
 The user browses by category, decides which news source he wants to see according to keywords, and clicks on the button related to it.
 
-## Initial Step-By-Step Description
+### ## Initial Step-By-Step Description
 
 The user can view the types of news without having to log in to the web application adequately.
 
@@ -162,7 +162,7 @@ The user can view the types of news without having to log in to the web applicat
 
 3. The user clicks on the news item that the user decides.
 
-## Exception Path
+###  Exception Path
 
 1. The user selects a news from the list.
 
@@ -177,14 +177,14 @@ The user can view the types of news without having to log in to the web applicat
                                                              6
 
 
-# 1.5. Select File
+##  1.5. Select File
 [![image](https://i.hizliresim.com/3z2Lo0.png)](https://hizliresim.com/3z2Lo0)
 
-## General Description
+###  General Description
 
 Look at the file and assigns the user to decide which one you want to classify.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The user does not have to log in to the web application system.
 
@@ -192,7 +192,7 @@ The user does not have to log in to the web application system.
 
 2. User clicks on the file it decides
 
-## Exception Path
+###  Exception Path
 
 1. The user selects a news file from the list.
 
@@ -202,15 +202,15 @@ The user does not have to log in to the web application system.
 
                                                        7   
 
-# 1.6. Select the Classification Types and Classification
+##  1.6. Select the Classification Types and Classification
 
 [![image](https://i.hizliresim.com/r1YM63.png)](https://hizliresim.com/r1YM63)
 
-## General Description
+###  General Description
 
 The news file that the user wants to see opens.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The user does not have to log in to see the file.
 
@@ -223,17 +223,17 @@ The user does not have to log in to see the file.
 
                                                              8
 
-#  2.  User Guide for System Administrator
+##   2.  User Guide for System Administrator
 
-# 2.1. Administrator Login
+##  2.1. Administrator Login
 
 [![image](https://i.hizliresim.com/vPY5pA.png)](https://hizliresim.com/vPY5pA)
 
-## General Description
+###  General Description
 
 The page will open for the administrator to login to the system.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The administrator has to log in to the system in order to see the classification files.
 
@@ -245,14 +245,14 @@ The administrator has to log in to the system in order to see the classification
 
                                                       9
 
-#  2.2. Admin Dashboard
+##  2.2. Admin Dashboard
 [![image](https://i.hizliresim.com/NDYAnQ.png)](https://hizliresim.com/NDYAnQ)
 
-## General Description
+###  General Description
 
 The admin views the all the users.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The user must be logged in to web application system .
 
@@ -262,15 +262,15 @@ The user must be logged in to web application system .
 
                                                           10
 
-# Add Data
+## 2.3 Add Data
 
 [![image](https://i.hizliresim.com/6NYPD3.png)](https://hizliresim.com/6NYPD3)
 
-## General Description
+###  General Description
 
 The system admin adds the cluster from data list if the companies wills to register themselves and validates administrators.
 
-## Initial Step-By-Step Description
+###  Initial Step-By-Step Description
 
 The system admin must be logged in administration system.
 
@@ -282,7 +282,7 @@ The system admin must be logged in administration system.
 
 4. The system adds news to list on database system.
 
-## Exception Path
+###  Exception Path
 
 1. The system admin views the user information list.
 
