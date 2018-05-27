@@ -65,7 +65,7 @@
 
 1.1. Register to Web Application
 
-[![image](https://i.hizliresim.com/dB4kOQ.png)](https://hizliresim.com/dB4kOQ)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Register_merve.png)
                         Figure 1: Register to Web Application
 ###  General Description
 
@@ -88,7 +88,7 @@ The user indicates his/her personal information.
                                                             3
 
 ##  1.2. Login to Web Application
-([![image](https://i.hizliresim.com/7D2MBm.png)](https://hizliresim.com/7D2MBm))
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Login_merve.png)
                     Figure 2:Login to Web Application
 
 ###  General Description
@@ -117,7 +117,7 @@ The user must register to login for web application system.
 
 ##  1.3. Select Data Language
 
-[![image](https://i.hizliresim.com/j6zVDr.png)](https://hizliresim.com/j6zVDr)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/1.sayfa%20denemegrid.png)
 
 
 ###  General Description
@@ -148,7 +148,7 @@ The user does not have to be logged in to the web application system for this sy
 
 ##   1.4. Select News Item
 
-[![image](https://i.hizliresim.com/aYP2b4.png)](https://hizliresim.com/aYP2b4)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/2.sayfa%20denemegrid.png)
 
 ### ## General Description
 The user browses by category, decides which news source he wants to see according to keywords, and clicks on the button related to it.
@@ -179,7 +179,7 @@ The user can view the types of news without having to log in to the web applicat
 
 
 ##  1.5. Select File
-[![image](https://i.hizliresim.com/3z2Lo0.png)](https://hizliresim.com/3z2Lo0)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/3.sayfa%20denemegrid.png)
 
 ###  General Description
 
@@ -205,7 +205,7 @@ The user does not have to log in to the web application system.
 
 ##  1.6. Select the Classification Types and Classification
 
-[![image](https://i.hizliresim.com/r1YM63.png)](https://hizliresim.com/r1YM63)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/4.sayfa%20denemegrid.png)
 
 ###  General Description
 
@@ -228,7 +228,7 @@ The user does not have to log in to see the file.
 
 ##  2.1. Administrator Login
 
-[![image](https://i.hizliresim.com/vPY5pA.png)](https://hizliresim.com/vPY5pA)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Login_merve.png)
 
 ###  General Description
 
@@ -247,7 +247,7 @@ The administrator has to log in to the system in order to see the classification
                                                       9
 
 ##  2.2. Admin Dashboard
-[![image](https://i.hizliresim.com/NDYAnQ.png)](https://hizliresim.com/NDYAnQ)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/listuserinformation.png)
 
 ###  General Description
 
@@ -265,7 +265,7 @@ The user must be logged in to web application system .
 
 ## 2.3 Add Data
 
-[![image](https://i.hizliresim.com/6NYPD3.png)](https://hizliresim.com/6NYPD3)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/add_Dataset.png)
 
 ###  General Description
 
