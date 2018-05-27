@@ -2552,36 +2552,36 @@
     <em> Figure 13. Home Page</em>
 </p>
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/RegisterPage.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Register_merve.png]]
     <em> Figure 14. Register Page</em>
 </p>
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/login.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/Login_merve.png]]
     <em> Figure 15. Login Page</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/datasetbutton.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/1.sayfa%20denemegrid.png]]
     <em> Figure 16. Click the Dataset Button</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/clusterbutton.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/2.sayfa%20denemegrid.png]]
     <em> Figure 17. Click the Cluster Button</em>
 </p>
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/dotestbutton.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/4.sayfa%20denemegrid.png]]
     <em> Figure 18. Click the Do test Button</em>
 </p>
 
 ***
 
 <p align="center">
-    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/seesuccessbutton.png]]
+    [[https://github.com/CankayaUniversity/ceng-407-408-project-semantic-document-classification/blob/master/src/Images/5.sayfa%20denemegrid.png]]
     <em> Figure 19. Click the See Success Score Button</em>
 </p>
 <h1>
