@@ -47,15 +47,15 @@
 
  1.6. Select the Classification Types and Classification.............8
 
- 2.  User Guide for System Administrator............................9
+ 2.  User Guide for System Administrator.............................9
 
- 2.1. Administrator Login........................................9
+ # 2.1. Administrator Login..........................................9
 
  2.2. Admin Dashboard...............................................10
 
- 3.3. Add Data...................................................11
+ 3.3. Add Data......................................................11
 
- 3.4. Remove Data................................................12
+ 
 
                                                            2
 
@@ -150,32 +150,150 @@ The user does not have to be logged in to the web application system for this sy
 [![image](https://i.hizliresim.com/aYP2b4.png)](https://hizliresim.com/aYP2b4)
 
 ## General Description
-
-The user selects specialty area, browses through categories, searches by keywords, explores by field of study and the list will come up with the appropriate companies and selects a company if the company has a quota.
+The user browses by category, decides which news source he wants to see according to keywords, and clicks on the button related to it.
 
 ## Initial Step-By-Step Description
 
-The user must be logged in to web application system for select the company in list.
+The user can view the types of news without having to log in to the web application adequately.
 
-1. The user selects for the company he/she wants to do internship after company listed.
+1. Select the type from the list of users to the news.
 
-2. The user will be able to choose according to his/her preference and quota.
+2. The user will be able to choose according to his / her preference .
 
-3. The user clicks the OK button.
+3. The user clicks on the news item that the user decides.
 
 ## Exception Path
 
-1. The user selects a company from list.
+1. The user selects a news from the list.
 
-2. The user after selected a company, clicks OK button.
+2. The user after selected a cnews type, clicks on the news item button.
 
-3. System alerts the user that the quota is full.
+3. The system tells the user that it can not reach the database.
 
-4. System alerts the user that not suitable company for specialty area.
+4. The system user can not reach that news item.
 
 5. The system gets error message display.
 
                                                              6
 
+
+# 1.5. Select File
+[![image](https://i.hizliresim.com/3z2Lo0.png)](https://hizliresim.com/3z2Lo0)
+
+## General Description
+
+Look at the file and assigns the user to decide which one you want to classify.
+
+## Initial Step-By-Step Description
+
+The user does not have to log in to the web application system.
+
+1. The user clicks the news file.
+
+2. User clicks on the file it decides
+
+## Exception Path
+
+1. The user selects a news file from the list.
+
+2. The user after selected a cnews file, clicks on the news file button.
+
+3. The system tells the user that it can not reach the database.
+
+                                                       7   
+
+# 1.6. Select the Classification Types and Classification
+
+[![image](https://i.hizliresim.com/r1YM63.png)](https://hizliresim.com/r1YM63)
+
+## General Description
+
+The news file that the user wants to see opens.
+
+## Initial Step-By-Step Description
+
+The user does not have to log in to see the file.
+
+1. The user decides which method to classify this file.
+
+2. Clicks on the button of the decision method.
+
+3. The requested file begins to be categorized.
+
+
+                                                             8
+
+#  2.  User Guide for System Administrator
+
+# 2.1. Administrator Login
+
+[![image](https://i.hizliresim.com/vPY5pA.png)](https://hizliresim.com/vPY5pA)
+
+## General Description
+
+The page will open for the administrator to login to the system.
+
+## Initial Step-By-Step Description
+
+The administrator has to log in to the system in order to see the classification files.
+
+1. The administrator enters the information to login to the system
+
+2. Click on the login button after entering the administrator information.
+
+3. The administrator enters the system.
+
+                                                      9
+
+#  2.2. Admin Dashboard
+[![image](https://i.hizliresim.com/NDYAnQ.png)](https://hizliresim.com/NDYAnQ)
+
+## General Description
+
+The admin views the all the users.
+
+## Initial Step-By-Step Description
+
+The user must be logged in to web application system .
+
+1. Direct list of what appears in front of the manager.
+
+2. The admin views the information of company and users.
+
+                                                          10
+
+# Add Data
+
+[![image](https://i.hizliresim.com/6NYPD3.png)](https://hizliresim.com/6NYPD3)
+
+## General Description
+
+The system admin adds the cluster from data list if the companies wills to register themselves and validates administrators.
+
+## Initial Step-By-Step Description
+
+The system admin must be logged in administration system.
+
+1. The system admin views the user list.
+
+2. The system administrator selects the file to install.
+
+3. The system admin clicks Save button.
+
+4. The system adds news to list on database system.
+
+## Exception Path
+
+1. The system admin views the user information list.
+
+2. The system administrator selects the file to install.
+
+3. The system admin clicks Save button.
+
+4. The system has detected that the file is already listed.
+
+5. The system gets error message
+        
+                                                         11
 
 
